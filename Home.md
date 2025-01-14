@@ -23,4 +23,5 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 0
+2   | [[Example]]                                       | 0
 
