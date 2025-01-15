@@ -1,0 +1,26 @@
+# Prism: Competitive Benchmarking for Developer Productivity & Performance  
+
+## Pitch  
+Prism empowers tech leadership to unlock actionable insights into developer productivity by offering free internal metrics and premium benchmarking against industry standards. It’s the ultimate tool for optimizing development processes and staying competitive in a fast-paced market.  
+
+### Idea  
+Many companies struggle to evaluate developer productivity due to a lack of comprehensive insights and industry benchmarks, leading to inefficiencies, poor resource allocation, and missed opportunities for improvement. Current solutions are expensive and fail to provide comparative data, leaving leadership without the context needed to optimize workflows and make informed decisions. Prism solves this by offering actionable insights through a combination of free internal metrics and premium anonymized benchmarking, helping organizations improve efficiency, scale effectively, and maintain a competitive edge.  
+
+### Validation  
+We have spoken with several tech leaders, including the CEO and two co-founders of Podium, the CTO and CPO of BambooHR, and the former CEO of Pluralsight. Across the board, they identified challenges in contextualizing developer productivity data and expressed interest in Prism's solution.  
+
+Additionally, companies like Podium, Campfire, Stratus, Parallel, and Renew are already signed up and excited for Prism’s launch. Podium indicated they’d pay up to $5,000 annually for the platform.  
+
+This project is part of *Sandbox*—a two-semester program where students work to build and launch a software business. Prism is already under development.  
+
+## Summary of Features  
+- **Developer Dashboard:** Tracks internal productivity metrics, such as cycle time, merge requests per week, and code quality.  
+- **Industry Benchmarking:** Displays anonymized productivity data for companies of similar size and industry.  
+- **User-Driven Enhancements:** Ongoing features refined through user testing.  
+
+## Possible Architectures  
+- **Frontend:** React for a seamless and interactive user experience.  
+- **Backend:** Hosted on AWS, ensuring scalability and reliability.  
+- **Database:** DynamoDB to efficiently store and query developer metrics and benchmarking data.  
+
+*Proposed by Tanner England*  
