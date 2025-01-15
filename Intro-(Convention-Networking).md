@@ -5,7 +5,7 @@ I've gone to multiple conventions over the years, and the biggest problems I've 
 2. It is hard to meet the people I want to meet (i.e. vendors at the convention)
 
 ### Validation
-I've talked to multiple vendors at conventions. One told me they pay upwards of **$50,000** for spot at conventions hoping they can get ONE customer. They showed interest in streamlining the process of meeting customers.
+I've talked to multiple vendors at conventions and have met with convention organizers as well. One vendor told me they pay upwards of **$50,000** for spot at conventions hoping they can get ONE customer. They showed interest in streamlining the process of meeting customers.
 
 ### Idea
 Intro is an app designed to connect vendors with buyers at conventions by matching users with similar interests. For example, a vendor selling accounting software could connect with buyers looking for such tools.
