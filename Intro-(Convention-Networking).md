@@ -1,0 +1,30 @@
+## Pitch
+### Background 
+I've gone to multiple conventions over the years, and the biggest problems I've seen with them is
+1. The apps they have people download are pretty low quality and often buggy
+2. It is hard to meet the people I want to meet (i.e. vendors at the convention)
+
+### Validation
+I've talked to multiple vendors at conventions. One told me they pay upwards of **$50,000** for spot at conventions hoping they can get ONE customer. They showed interest in streamlining the process of meeting customers.
+
+### Idea
+Intro is an app designed to connect vendors with buyers at conventions by matching users with similar interests. For example, a vendor selling accounting software could connect with buyers looking for such tools.
+
+## Summary of Features
+### Short Term
+1. Use mock convention data.
+2. Users can create profiles, specify who they want to meet, and connect with them.
+
+### Long Term Stretch Goal (Most likely won't happen in timeframe of semester)
+Create a template app for conventions to upload maps, schedules, etc., replacing their current apps.
+
+## Possible Architecture (This is flexible)
+Native App - Use Flutter framework for cross-OS compatibility
+
+Hosting - AWS (AWS Amplify makes this very easy as a server-less option)
+
+DB - AWS DynamoDB
+
+(Note: Flutter is beginner-friendly, especially with AI tools.)
+
+
