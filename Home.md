@@ -24,4 +24,5 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 0
 2   | [[Example]]                                       | 0
+3   | [[Intro (Convention Networking)]]                 | 0
 
