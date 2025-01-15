@@ -28,3 +28,6 @@ DB - AWS DynamoDB
 (Note: Flutter is beginner-friendly, especially with AI tools.)
 
 
+
+*Proposed by Brandon Paul*
+
