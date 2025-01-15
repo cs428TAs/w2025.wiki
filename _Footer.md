@@ -1,1 +1,0 @@
-Proposed by Brandon Paul
