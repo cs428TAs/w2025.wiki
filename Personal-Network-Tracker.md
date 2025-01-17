@@ -11,7 +11,7 @@ Have you ever had the burning desire to quantify and map out your connections? A
 * Private v. Public Networks
 * Following "friends"
 
-## Possible Architectures (optional)
+## Possible Architectures
 My previous experience is in javascript/typescript, react, vite and aws
 It would be cool to develop as a progressive web app
 Currently learning about github pages and actions which could be useful
