@@ -18,5 +18,8 @@ Currently learning about github pages and actions which could be useful
 
 Open to trying other architectures if the idea gets funded
 
+
+*Proposed by Daniel Spiesman*
+
 :)
 
