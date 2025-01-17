@@ -27,4 +27,5 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Intro (Convention Networking)]]                 | 1
 4   | [[Prism]]                                         | 1
 5   | [[Mom's Kitchen]]                                 | 1
+6   | [[Personal Network Tracker]]                      | 1
 
