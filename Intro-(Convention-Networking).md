@@ -13,7 +13,7 @@ Intro is an app designed to connect vendors with buyers at conventions by matchi
 ## Summary of Features
 ### Short Term
 1. Use mock convention data.
-2. Users can create profiles, specify who they want to meet, and connect with them.
+2. Users can create profiles, specify who they want to meet, and arrange meetups with vendors.
 3. Possibly include some AI features of making connection suggestions to users.
 
 ### Long Term Stretch Goal (Most likely won't happen in timeframe of semester)
