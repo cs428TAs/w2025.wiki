@@ -30,4 +30,5 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Personal Network Tracker]]                      | 1
 7   | [[Drink Your Water]].                             | 1
 8   | [[Goal Tracker]]                                  | 1
+9   | [[Carrots of Chaos: A Spud Defender]]             | 1
 
