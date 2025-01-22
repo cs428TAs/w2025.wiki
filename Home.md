@@ -31,4 +31,5 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Drink Your Water]].                             | 1
 8   | [[Goal Tracker]]                                  | 1
 9   | [[Carrots of Chaos: A Spud Defender]]             | 1
+10  | [[Run of the Mine]]                               | 1
 
