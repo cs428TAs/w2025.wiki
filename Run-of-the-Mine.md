@@ -1,0 +1,30 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bd32aa4c-d722-4632-8881-73a6697be277" alt="Alt text" width="400" />
+</p>
+
+***Run of the Mine*** asks the question: What if Minesweeper… was awesome?!? The result? A rogue-like spelunking adventure! Players must rapidly mine through grid-based caves, collect treasures, and avoid an instant explosive death—all while racing the clock. This game was designed with supervision from a veteran game designer from Epic Games.
+
+- Mine tiles for treasure and use minesweeper logic to avoid an early demise.
+- Each floor has a strict timer that triggers a collapse. Find the exit before it’s too late—or risk it all for more loot.
+- Boons & Upgrades: Find shops to sell treasures and purchase boons—enhance your mining radius, gain extra lives, or drop bombs to carve new paths.
+
+## Summary of Features
+
+1.	**Procedural Cave Generation**
+	- Goal: Create an infinitely repayable experience.
+	- Technical Challenge: Data structures & algorithms for varied levels (size, loot distribution, hazard placement).
+2.	**Core Character Control**
+	- *Mining*: The primary way to interact with everything!
+	- *Movement & Controls*: Smooth, responsive, quick movement (Think Overcooked!)
+	- *Camera*: Top down fixed-angle camera perspective (Think 2D/2.5D Zelda!)
+3.	**Core Loop**
+	- *Navigation*: Mine for resources and avoid death with simple but explicit information
+	- *Timer & Collapse*: If players don’t move fast enough, the level collapses.
+	- *Resource Management*: Limited inventory space and different resource values force strategic decisions (what to keep vs. sell).
+4.	**Boons**
+	- *Inter-floor Shop*: Randomly placed shops let players sell resources and buy “boons” (e.g., bigger mining radius, bombs with cooldowns).
+	- Scope of boons is very flexible! Lets have fun with it, and also not kill our selves!
+5.	**Art**
+	- *Minimalist Tile Graphics*: Simple geometry, distinct color palettes.
+	- *Basic Character*: Let's avoid character animation. Perhaps a Paper Mario style player?
+	- *Emphasis on Game Feel*: Use screen shake, sound cues, and other programmer hacks to convey impact instead of complex animations.
