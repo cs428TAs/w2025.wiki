@@ -34,4 +34,4 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Run of the Mine]]                               | 1
 11  | [[Training Tracker]]                              | 1
 12  | [[LiftBuilder]]                                   | 1
-
+13  | [[Finder]]                                        | 1
