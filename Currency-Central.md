@@ -12,3 +12,4 @@ Currency Central is an easy to use currency/coin collecting application that all
 * Can separate into different named collections.
 ## Possible Architectures
 Could potentially be hosted on and android application or an AWS server.
+Posted by Talmage Bird
