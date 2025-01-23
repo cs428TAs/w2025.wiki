@@ -32,4 +32,4 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Goal Tracker]]                                  | 1
 9   | [[Carrots of Chaos: A Spud Defender]]             | 1
 10  | [[Run of the Mine]]                               | 1
-
+11  | [[Training Tracker]]                              | 1
