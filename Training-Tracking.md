@@ -1,0 +1,4 @@
+# Pitch
+_Training Tracker_ is a platform where you can create, share, and track training programs for any workout schedule (with a heavy focus on marathon and triathlon training). This would include a calendar for easy scheduling and progress bars for tracking how much of your program you have completed vs how much you have skipped. You would be able to follow friends on their training journey and also be able to request or share specific training schedules. There would also be a goals menu where one can break down their fitness goals into a vision, long term, and short term goals. Finally, there would be an AI program generator that can help a beginner by asking for desired race pace/race length and prior experience and then provide a tailored program that can help the individual achieve their goals.
+
+_Proposed by Joseph Nelson_
