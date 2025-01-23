@@ -35,4 +35,4 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Training Tracker]]                              | 1
 12  | [[LiftBuilder]]                                   | 1
 13  | [[Finder]]                                        | 1
-14  | [[Currency Collector]]                            | 1
+14  | [[Currency Central]]                              | 1
