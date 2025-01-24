@@ -1,4 +1,4 @@
-# Pitch
+## Pitch
 Are you tired of throwing away food because it expired before you could use it? Do you struggle to keep track of what’s in your pantry and plan meals efficiently? Meet **ShelfLife**, the smart pantry management app designed to simplify your kitchen and reduce food waste.
 
 With **ShelfLife**, you can:
@@ -11,13 +11,13 @@ Whether you’re a busy professional, a home cook, or someone looking to save mo
 
 Take control of your kitchen with **ShelfLife**. Your food deserves better—and so do you.
 
-# Summary of Features
+## Summary of Features
 - Scan receipts to auto-import items to your digital inventory, or enter items yourself
 - **ShelfLife** estimates the expiration dates based on the food type, but the user can adjust the dates at any time
 - Add recipes to your cookbook and **ShelfLife** will tell you what ingredients you're missing
 - Tell **ShelfLife** which recipes you've made and your inventory will be automatically adjusted, or manually adjust your inventory after you eat
 
-# Possible Architectures
+## Possible Architectures
 ### Frontend
 I have lots of experience with React/Javascript so I would prefer to build the front-end with React or Next.js. 
 ### Backend
