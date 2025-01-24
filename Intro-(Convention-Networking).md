@@ -12,12 +12,22 @@ Intro is an app designed to replace existing convention apps and have functional
 
 ## Summary of Features
 ### Short Term
-1. Use mock convention data.
-2. Users can create profiles, specify who they want to meet, and arrange meetups with vendors.
-3. Possibly include some AI features of making connection suggestions to users.
+1. Use mock convention data for 
+ - Vendor name, contact information
+ - Vendor Product Information
 
-### Long Term Stretch Goal (Most likely won't happen in timeframe of semester)
-Create a template app for conventions to upload maps, schedules, etc., replacing their current apps.
+2. User Actions
+ - Browse all vendors in attendance and view their information
+ - Send a connection invite to meet with a vendor they are interested in
+
+3. Possible AI features
+ - User can just describe what they want (i.e. a certain type of software) and app will automatically find related vendors
+
+### Long Term Features (Not expected to complete during timeframe of semester)
+4. Incorporate a template app where:
+ - Conventions can upload their maps, schedules, etc.
+
+(Meant to replace their current apps as well include our connection functionality)
 
 ## Possible Architecture (This is flexible)
 Native App - Use Flutter framework for cross-OS compatibility
