@@ -1,4 +1,4 @@
-# Pitch
+## Pitch
 Introducing **Roo**, the friendly carpooling app that makes shared rides simple, affordable, and eco-friendly.
 
 With **Roo**, commuting has never been easier:
@@ -11,12 +11,12 @@ Whether you're commuting to work, heading to an event, or going home for the sum
 
 Hop into **Roo** today and make your ride count!
 
-# Summary of Features
+## Summary of Features
 - Set up regular carpools for daily commutes or recurring events.
 - **Roo** helps you visualize your environmental impact by estimating your reduced emissions and tracking them over time.
 - **Roo** promotes trust and safety with a community-based rating system.
 
-# Possible Architecture
+## Possible Architecture
 ### Frontend
 I have lots of experience with React/Javascript so I would prefer to build the front-end with React or Next.js.
 
