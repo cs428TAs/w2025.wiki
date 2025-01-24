@@ -37,3 +37,4 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Finder]]                                        | 1
 14  | [[Currency Central]]                              | 1
 15  | [[Grocery Cart Concierge]]                        | 1
+16  | [[Tamagotchi Health and Fitness Tacker]]          | 1
