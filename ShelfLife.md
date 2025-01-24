@@ -25,3 +25,5 @@ I have lots of experience with React/Javascript so I would prefer to build the f
 I've built several backend services with Express.js (shoutout to CS 260) but I'm interested in learning more about C#. If anyone interested in this app has C# experience, we can consider that for our backend; otherwise, I'd like to stick to Express.js to keep things easy.
 ### Infrastructure
 GitHub pages is super easy and free for hosting the frontend, that's my preference. But if we see this app making us millions, we can consider an AWS S3 & CloudFront setup. We can use AWS ECS (probably cheaper) or EC2 (definitely easier) for the backend.
+
+*Proposed by Beau Yancey*
