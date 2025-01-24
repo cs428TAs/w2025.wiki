@@ -36,3 +36,4 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[LiftBuilder]]                                   | 1
 13  | [[Finder]]                                        | 1
 14  | [[Currency Central]]                              | 1
+15  | [[Grocery Cart Concierge]]                        | 1
