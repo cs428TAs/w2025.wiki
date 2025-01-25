@@ -42,7 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[ShelfLife]]                                     | 1
 19  | [[Roo]]                                           | 1
 20  | [[OpenAgenda]]                                    | 1
-21  | [[Casual Minimalist Web Game]]                    | 1
+21  | [[Casual Minimalist Indie Game]]                    | 1
 22  | [[Local Event Organizer]]                         | 1
 23  | [[Karel J Robot Game]]                            | 1
 
