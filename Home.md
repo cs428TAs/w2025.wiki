@@ -45,6 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Casual Minimalist Indie Game]]                    | 1
 22  | [[Local Event Organizer]]                         | 1
 23  | [[Karel J Robot Game]]                            | 1
+24  | [[Reading Helper]] | 1
 
 
 
