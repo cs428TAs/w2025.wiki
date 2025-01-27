@@ -42,11 +42,12 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[ShelfLife]]                                     | 1
 19  | [[Roo]]                                           | 1
 20  | [[OpenAgenda]]                                    | 1
-21  | [[Casual Minimalist Indie Game]]                    | 1
+21  | [[Casual Minimalist Indie Game]]                  | 1
 22  | [[Local Event Organizer]]                         | 1
-23  | [[Reading Helper]] | 1
+23  | [[Reading Helper]]                                | 1
 24  | [[Accessibility Reviewer]]                        | 1
 25  | [[OutfitYou]]                                     | 1
 26  | [[Mic Runner]]                                    | 2
-27  | [[Shiver Shrine (1-Bit 3d game)]] | 1
+27  | [[Shiver Shrine (1-Bit 3d game)]]                 | 1
+28  | [[Meal Planner (Name Pending)]]                   | 1
 
