@@ -1,0 +1,18 @@
+# HELL BOGGLE
+## Pitch
+There's a game called Balatro that's become super popular over the past year. The core system is basically just playing poker hands, but the game has a ton of depth because it layers a bunch of modifiers to the game that synergize with each other in fun ways. 
+
+![image](https://github.com/user-attachments/assets/8cae1634-cec4-4c02-a620-d3bd009b2c29)
+![image](https://github.com/user-attachments/assets/ba23bc63-b2a6-4efd-a721-1a31549ce9e5)
+![image](https://github.com/user-attachments/assets/0f8f37cd-5f83-43f2-ad3f-7200d72560b2)
+
+My pitch is to basically do the same thing, but with the game Boggle at its core instead of Poker.
+
+## Summary of Features
+![image](https://github.com/user-attachments/assets/4d643f53-27b5-4090-b9cf-54540650cdc8)
+Boggle is a simple game where you're given a 4x4 grid of letters and have to spell words on them by connecting the letters together, and you earn more points the longer words you find. It's a simple loop that's extremely easy to understand, and it's also rife for fun modifiers in the style of Balatro. You could have modifiers like getting double score if you spell a color, or a modifier that lets any vowel count for any other vowel, or you could over time modify your dice to only have S, E, N, and L, and then spell SENSELESSNESS every round and get a billion points.
+
+## Architectures
+The appeal of a project like this is that it's very easy to create the core system, but after we do we can spend however much time we like designing and implementing wacky fun modifiers and polishing up the experience. As such we could really pick any game engine, but I think Unity or Godot would work well.
+
+Thanks!
