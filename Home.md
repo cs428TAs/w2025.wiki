@@ -44,9 +44,8 @@ After the deadline for proposals are in, students will put their names on lists 
 20  | [[OpenAgenda]]                                    | 1
 21  | [[Casual Minimalist Indie Game]]                    | 1
 22  | [[Local Event Organizer]]                         | 1
-23  | [[Karel J Robot Game]]                            | 1
-24  | [[Reading Helper]] | 1
-25  | [[Accessibility Reviewer]]                        | 1
-26  | [[OutfitYou]]                                     | 1
-27  | [[Mic Runner]]                                    | 2
+23  | [[Reading Helper]] | 1
+24  | [[Accessibility Reviewer]]                        | 1
+25  | [[OutfitYou]]                                     | 1
+26  | [[Mic Runner]]                                    | 2
 
