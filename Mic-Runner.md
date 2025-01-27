@@ -10,3 +10,5 @@ Have you ever been in an audience where one or two microphones are passed around
 # Possible Architectures
 - Local Wi-fi based architecture? bluetooth mesh network? for low latency
 - WebRTC?
+
+_Proposed by Molly Remer_
