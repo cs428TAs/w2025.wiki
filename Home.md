@@ -53,4 +53,5 @@ After the deadline for proposals are in, students will put their names on lists 
 29  | [[Hell Boggle]]                                   | 1
 30  | [[March Madness Matrix]]                          | 1
 31  | [[Man Page but Readable]]                         | 1
+32  | [[GoodRX for Hospital Costs]]                     | 1
 
