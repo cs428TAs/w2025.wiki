@@ -48,4 +48,5 @@ After the deadline for proposals are in, students will put their names on lists 
 24  | [[Accessibility Reviewer]]                        | 1
 25  | [[OutfitYou]]                                     | 1
 26  | [[Mic Runner]]                                    | 2
+27  | [[Shiver Shrine]] | 1
 
