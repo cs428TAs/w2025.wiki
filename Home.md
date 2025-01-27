@@ -52,4 +52,5 @@ After the deadline for proposals are in, students will put their names on lists 
 28  | [[Meal Planner (Name Pending)]]                   | 1
 29  | [[Hell Boggle]]                                   | 1
 30  | [[March Madness Matrix]]                          | 1
+31  | [[Man Page but Readable]]                         | 1
 
