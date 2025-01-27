@@ -1,0 +1,1 @@
+Create an app like Tinder, but for your dogs to hang out at the dog park. Find your dog a friend that looks classy.
