@@ -54,4 +54,5 @@ After the deadline for proposals are in, students will put their names on lists 
 30  | [[March Madness Matrix]]                          | 1
 31  | [[Man Page but Readable]]                         | 1
 32  | [[GoodRX for Hospital Costs]]                     | 1
+33  | [[Dog Mutual]]                                    | 1
 
