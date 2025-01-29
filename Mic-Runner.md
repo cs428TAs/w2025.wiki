@@ -1,12 +1,14 @@
 # Team
-* Quenton Barger
-* Charles Johnson
-* Molly Remer
-* Parker Shumard
-* Daniel Spiesman
-* Brixtin Walker
-* Conner Wattles
-* Kaiden Williams
+| Name                 | Role                 | Assignment(s)        |
+| -------------------- | -------------------- | -------------------- |
+| Quenton Barger       |                      |                      |
+| Charles Johnson      |                      |                      |
+| Molly Remer          |                      |                      |
+| Parker Shumard       |                      |                      |
+| Daniel Spiesman      |                      |                      |
+| Brixtin Walker       |                      |                      |
+| Conner Wattles       |                      |                      |
+| Kaiden Williams      |                      |                      |
 
 # Pitch
 Have you ever been in an audience where one or two microphones are passed around for questions? Imagine a solution that lets audience members use the microphone on their personal smartphone, with their voice broadcast directly over the rooms speakers. This would eliminate the need for "mic runners" or a single physical microphone being passed around. I'm imagining the audience could scan a qr code, or input a room pin and then tap to speak. 
