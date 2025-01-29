@@ -15,4 +15,13 @@ Boggle is a simple game where you're given a 4x4 grid of letters and have to spe
 ## Architectures
 The appeal of a project like this is that it's very easy to create the core system, but after we do we can spend however much time we like designing and implementing wacky fun modifiers and polishing up the experience. As such we could really pick any game engine, but I think Unity or Godot would work well.
 
-Thanks!
+
+## Team
+Luke Marley
+Joseph Wartle
+Ryan Baxter
+Will Clayton
+Tanner Atkin
+Garrett
+Brandon Paul
+
