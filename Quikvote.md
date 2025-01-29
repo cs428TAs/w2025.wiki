@@ -1,10 +1,9 @@
-# Quikvote
-## Pitch
+# Pitch
 Struggling to decide what to do with friends? Whether it’s picking a restaurant, movie, or activity, **QuikVote** makes group decisions fast and fair. Simply create a vote room, share it, and let everyone vote simultaneously. Don’t like the options? Add a new one in seconds! Once the votes are in, the results are clear, and you can get on with your plans. Make decisions effortlessly with QuikVote—the quick, easy solution to group indecision!
 
 This was the project I did for CS260. Here's a [demo](https://startup.quikvote.click/). I got some initial features into it, but I had planned more.
 
-## Summary of features (crossed out ones are already implemented)
+# Summary of features (crossed out ones are already implemented)
 - ~Basic username/password auth~
 - ~Sharable rooms where multiple people can vote simultaneously~
 - ~History of results (only for rooms you create)~
@@ -20,17 +19,17 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
   - Automatically kick users after period of inactivity
   - etc
 
-## Current Architecture
-### Frontend
+# Current Architecture
+## Frontend
 - React, javascript
 - Vanilla CSS
 
-### Backend
+## Backend
 - Node, javascript
 - MongoDB
 - AWS, EC2
 
-## Team
+# Team
 - Josh Hendershot
 - Garett Whimple
 - Connor Ellis
