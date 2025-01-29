@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Currency Central]]                              | 1
 15  | [[Grocery Cart Concierge]]                        | 1
 16  | [[Tamagotchi Health and Fitness Tacker]]          | 1
-17  | [[Quikvote]]                                      | 1
+17  | [[Quikvote]]                                      | 6
 18  | [[ShelfLife]]                                     | 1
 19  | [[Roo]]                                           | 1
 20  | [[OpenAgenda]]                                    | 1
