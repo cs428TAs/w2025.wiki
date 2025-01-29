@@ -17,11 +17,11 @@ The appeal of a project like this is that it's very easy to create the core syst
 
 
 ## Team
-Luke Marley
-Joseph Wartle
-Ryan Baxter
-Will Clayton
-Tanner Atkin
-Garrett
-Brandon Paul
+- Luke Marley
+- Joseph Wartle
+- Ryan Baxter
+- Will Clayton
+- Tanner Atkin
+- Garrett
+- Brandon Paul
 
