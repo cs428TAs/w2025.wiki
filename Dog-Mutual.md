@@ -1,1 +1,13 @@
+# Pitch
 Create an app like Tinder, but for your dogs to hang out at the dog park. Find your dog a friend that looks classy.
+
+# Features 
+TBD
+
+# Team
+1. **Stephen Amos**
+2. **Tess Herrington**
+3. **Zachary Johnson**
+4. **Joshua Nielsen**
+5. **John Olson**
+6. **Beau Yancey**
