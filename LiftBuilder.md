@@ -63,8 +63,8 @@ to power decision making for a workout matrix given a list of supported workout 
 *Proposed by Nikolas Earl*
 
 #### Roster
--Austin Warnick
--Talmage Bird
--Nikolas Earl
--Rebekah Erikson
--Sam Gwilliam
+* Austin Warnick
+* Talmage Bird
+* Nikolas Earl
+* Rebekah Erikson
+* Sam Gwilliam
