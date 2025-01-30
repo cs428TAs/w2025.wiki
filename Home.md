@@ -22,37 +22,38 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                                      | 0
-10   | [[Example]]                                       | 0
-3   | [[Intro (Convention Networking)]]                 | 1
-4   | [[Prism]]                                         | 1
-5   | [[Mom's Kitchen]]                                 | 1
-6   | [[Personal Network Tracker]]                      | 1
-7   | [[Drink Your Water]].                             | 1
-8   | [[Goal Tracker]]                                  | 1
-9   | [[Carrots of Chaos: A Spud Defender]]             | 1
-2  | [[Run of the Mine]]                               | 2
-11  | [[Training Tracker]]                              | 1
-12  | [[LiftBuilder]]                                   | 1
-13  | [[Finder]]                                        | 1
-14  | [[Currency Central]]                              | 1
-15  | [[Grocery Cart Concierge]]                        | 1
-16  | [[Tamagotchi Health and Fitness Tacker]]          | 1
-17  | [[Quikvote]]                                      | 6
-18  | [[ShelfLife]]                                     | 1
-19  | [[Roo]]                                           | 1
-20  | [[OpenAgenda]]                                    | 1
-21  | [[Casual Minimalist Indie Game]]                  | 1
-22  | [[Local Event Organizer]]                         | 1
-23  | [[Reading Helper]]                                | 1
-24  | [[Accessibility Reviewer]]                        | 1
-25  | [[OutfitYou]]                                     | 1
-26  | [[Mic Runner]]                                    | 8
-27  | [[Shiver Shrine (1-Bit 3d game)]]                 | 1
-28  | [[Meal Planner (Name Pending)]]                   | 1
-29  | [[Hell Boggle]]                                   | 7
-30  | [[March Madness Matrix]]                          | 1
-31  | [[Man Page but Readable]]                         | 1
-32  | [[GoodRX for Hospital Costs]]                     | 1
-33  | [[Dog Mutual]]                                    | 6
+1  | [[Dog Mutual]]                                    | 6
+2   | [[Frasgird]]                                     | 5
+3  | [[GoodRX for Hospital Costs]]                     | 10
+4  | [[Hell Boggle]]                                   | 7
+5  | [[LiftBuilder]]                                   | 5
+6  | [[March Madness Matrix]]                          | 6
+7  | [[Mic Runner]]                                    | 8
+8   | [[Personal Network Tracker]]                     | 4
+9  | [[Quikvote]]                                      | 6
+10  | [[Run of the Mine]]                              | 7
+11  | [[ShelfLife]]                                    | 5
+∞   | DROPPED                                          | -         
+12   | ~~[[Example]]~~                                      | 0
+13   | ~~[[Intro (Convention Networking)]]~~                | 0
+14   | ~~[[Prism]]~~                                        | 0
+15   | ~~[[Mom's Kitchen]]~~                                | 0
+16   | ~~[[Drink Your Water]]~~                             | 0
+17  | ~~[[Goal Tracker]]~~                                  | 0
+18  | ~~[[Carrots of Chaos: A Spud Defender]]~~             | 0
+19  | ~~[[Training Tracker]]~~                              | 0
+20  | ~~[[Finder]]~~                                        | 0
+21  | ~~[[Currency Central]]~~                              | 0
+22  | ~~[[Grocery Cart Concierge]]~~                        | 0
+23  | ~~[[Tamagotchi Health and Fitness Tacker]]~~          | 0
+24  | ~~[[Roo]]~~                                           | 0
+25  | ~~[[OpenAgenda]]~~                                    | 0
+26  | ~~[[Casual Minimalist Indie Game]]~~                  | 0
+27  | ~~[[Local Event Organizer]]~~                         | 0
+28  | ~~[[Reading Helper]]~~                                | 0
+29  | ~~[[Accessibility Reviewer]]~~                        | 0
+30  | ~~[[OutfitYou]]~~                                     | 0
+31  | ~~[[Shiver Shrine (1-Bit 3d game)]]~~                 | 0
+32  | ~~[[Meal Planner (Name Pending)]]~~                   | 0
+33  | ~~[[Man Page but Readable]]~~                         | 0
 
