@@ -47,7 +47,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[Reading Helper]]                                | 1
 24  | [[Accessibility Reviewer]]                        | 1
 25  | [[OutfitYou]]                                     | 1
-26  | [[Mic Runner]]                                    | 2
+26  | [[Mic Runner]]                                    | 8
 27  | [[Shiver Shrine (1-Bit 3d game)]]                 | 1
 28  | [[Meal Planner (Name Pending)]]                   | 1
 29  | [[Hell Boggle]]                                   | 7
