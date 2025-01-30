@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 0
-2   | [[Example]]                                       | 0
+10   | [[Example]]                                       | 0
 3   | [[Intro (Convention Networking)]]                 | 1
 4   | [[Prism]]                                         | 1
 5   | [[Mom's Kitchen]]                                 | 1
@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Drink Your Water]].                             | 1
 8   | [[Goal Tracker]]                                  | 1
 9   | [[Carrots of Chaos: A Spud Defender]]             | 1
-10  | [[Run of the Mine]]                               | 2
+2  | [[Run of the Mine]]                               | 2
 11  | [[Training Tracker]]                              | 1
 12  | [[LiftBuilder]]                                   | 1
 13  | [[Finder]]                                        | 1
