@@ -29,4 +29,13 @@
 	- *Basic Character*: Let's avoid character animation. Perhaps a Paper Mario style player?
 	- *Emphasis on Game Feel*: Use screen shake, sound cues, and other programmer hacks to convey impact instead of complex animations.
 
+## Team Members
+ - Rachel George
+ - Sophie Welton
+ - Ash Hammond
+ - Ryan Jensen
+ - Caleb Calderwood
+ - Hayden Welton
+ - David T
+
 *Proposed by Joseph Wardle*
