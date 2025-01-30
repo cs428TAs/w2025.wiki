@@ -18,7 +18,7 @@ This project is part of *Sandbox*—a two-semester program where students work t
 - **Industry Benchmarking:** Displays anonymized productivity data for companies of similar size and industry.  
 - **User-Driven Enhancements:** Ongoing features refined through user testing.  
 
-## Possible Architectures  
+## Architecture
 - **Frontend:** React for a seamless and interactive user experience.  
 - **Backend:** Hosted on AWS, ensuring scalability and reliability.  
 - **Database:** DynamoDB to efficiently store and query developer metrics and benchmarking data.
