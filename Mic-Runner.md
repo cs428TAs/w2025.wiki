@@ -2,13 +2,45 @@
 | Name                 | Role                 | Assignment(s)        |
 | -------------------- | -------------------- | -------------------- |
 | Quenton Barger       |                      |                      |
-| Charles Johnson      |                      |                      |
-| Molly Remer          |                      |                      |
-| Parker Shumard       |                      |                      |
+| Charles Johnson      | Project Manager      |                      |
+| Molly Remer          | Lead UI Designer     |                      |
+| Parker Shumard       | Chief Architect      |                      |
 | Daniel Spiesman      |                      |                      |
 | Brixtin Walker       |                      |                      |
 | Conner Wattles       |                      |                      |
 | Kaiden Williams      |                      |                      |
+
+
+# Minutes
+
+## Jan 30, 2025
+
+### UX goals:
+Presenter/moderator:
+1. Hosts a room
+- presenter can create a room
+- choose who can talk based on a user queue
+- remove from the queue
+- mute/kick controls
+- toggle Q/A 
+
+User:
+1. Can speak and goes to audio system
+- User has a name
+- Refresh
+- Write a message 
+- See what number they are
+- Room code
+- Can push a button and speak when holding
+- Avoid horrible feedback
+
+Peer-to-peer front end with WebRTC (WiFi or bluetooth)
+
+### Tasks
+- [x] Set up [git repo](https://github.com/cjvuoksi/Mic-Runner)
+- [] Research technologies and approaches for Monday (report real-time on discord)
+- [] Split?
+- [] Roles
 
 # Pitch
 Have you ever been in an audience where one or two microphones are passed around for questions? Imagine a solution that lets audience members use the microphone on their personal smartphone, with their voice broadcast directly over the rooms speakers. This would eliminate the need for "mic runners" or a single physical microphone being passed around. I'm imagining the audience could scan a qr code, or input a room pin and then tap to speak. 
