@@ -22,6 +22,6 @@ The appeal of a project like this is that it's very easy to create the core syst
 - Ryan Baxter
 - Will Clayton
 - Tanner Atkin
-- Garrett
+- Garrett Vance
 - Brandon Paul
 
