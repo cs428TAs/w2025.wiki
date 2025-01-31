@@ -1,6 +1,6 @@
 # Overview
 
-PriceMD, the official name for the "GoodRx for Hospital Costs" project idea, is an app that helps users to view healthcare prices for specific procedures at hospitals in their area. The goal is to coalesce and unify data that is currently publicly available but not yet easily accessible. Proposed by Rebekah Daniels.
+PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, is an app that helps users to view healthcare prices for specific procedures at hospitals in their area. The goal is to coalesce and unify data that is currently publicly available but not yet easily accessible. Proposed by Rebekah Daniels.
 
 # Team
 
