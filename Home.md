@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1  | [[Dog Mutual]]                                    | 6
 2   | [[Frasgird]]                                     | 5
-3  | [[GoodRX for Hospital Costs]]                     | 10
+3  | [[PriceMD]] (fka [[GoodRX for Hospital Costs]])                 | 9
 4  | [[Hell Boggle]]                                   | 7
 5  | [[LiftBuilder]]                                   | 5
 6  | [[March Madness Matrix]]                          | 6
