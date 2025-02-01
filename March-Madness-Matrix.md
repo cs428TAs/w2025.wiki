@@ -1,4 +1,9 @@
-March Madness Matrix
+## Roster
+Jayden Allen
+Joseph Nelson
+Jonah Kunzler
+Jared Rodriguez
+Mario Rodriguez
 
 ## Pitch
 Have you ever wanted to make better predictions for your March Madness Bracket? Imagine a platform where fans can easily view historical team statistics, compare matchups, and instantly receive win probabilities using machine learning all in one place. With March Madness Matrix, users can leverage the power of neural networks and historical data to create informed brackets and even explore potential upsets. The platform is simple to use: just input teams and explore statistical data, and the app provides predictions and insights. The best part is we can test the model this coming March.
