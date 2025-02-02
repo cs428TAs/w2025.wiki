@@ -29,3 +29,6 @@ GitHub pages is super easy and free for hosting the frontend, that's my preferen
 Team members: 
 Amber jarvi
 Elle Kelsey
+Jonghyuk Lee
+Benjamin Peek
+Jacob Williams 
