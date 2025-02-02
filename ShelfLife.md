@@ -26,3 +26,6 @@ I've built several backend services with Express.js (shoutout to CS 260) but I'm
 GitHub pages is super easy and free for hosting the frontend, that's my preference. But if we see this app making us millions, we can consider an AWS S3 & CloudFront setup. We can use AWS ECS (probably cheaper) or EC2 (definitely easier) for the backend.
 
 *Proposed by Beau Yancey*
+Team members: 
+Amber jarvi
+Elle Kelsey
