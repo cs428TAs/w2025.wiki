@@ -12,8 +12,6 @@
 
 ## Organization Chart
 
-![OrgChart drawio-4](https://github.com/user-attachments/assets/7c23dea5-17c0-443d-a597-4ea2a48b1592)
-
 ![OrgChart drawio](https://github.com/user-attachments/assets/b5e6f674-67f0-4cc6-b60c-120fcf80350f)
 
 ## Role Requirements
