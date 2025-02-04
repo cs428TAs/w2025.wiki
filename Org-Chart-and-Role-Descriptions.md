@@ -1,31 +1,87 @@
 _<-- back to [[PriceMD]]_
 
-PriceMD is split into three sub-teams: Data, Frontend, and Backend. Here are the role requirements for each team member, organized by sub-team:
 
-### Data
+## Organization Chart
+
+PriceMD is split into three sub-teams: data, front end, and back end. 
+
+![image](https://github.com/user-attachments/assets/da0e56a3-23c6-4452-b96b-4720c02dfeb9)
+
+
+## Roles
+Here are the role requirements for each team member, organized by sub-team:
+
+### Data -- !! INCOMPLETE
 
 Caleb
 
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
+
 Elaine
+
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
 
 Jaclyn
 
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
+
 Sophie
+
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
 
 ### Front End
 
 Clayton
 
+* Building and arranging UI components
+* Touch-up and polish existing UI for a cohesive look
+* Coordinates with Hayden to implement UI
+* Coordinates with Olivia to develop components
+
 Hayden
+
+* UI/UX head designer
+* Customer interfacing and satisfaction
+* Frontend Product Manager
+* Communicates with end user as well as other team members
 
 Olivia
 
+* Building and arranging UI components
+* Touch-up and polish existing UI for a cohesive look
+* Coordinates with Hayden to implement UI
+* Coordinates with Clayton to develop components
+
 Yirang
 
-### Back End
+* Front end team lead - associated coordination/managerial tasks
+* Developing and implementing UI
+* API integration with backend
+
+### Back End -- !! INCOMPLETE
 
 Jonathan
 
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
+
 Matheus
 
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
+
 Rebekah
+
+* Activities and deliverables responsible for
+* Any "gatekeeper" (approval/decision) authority
+* Management/communication lines with other team members
