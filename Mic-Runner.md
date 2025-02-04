@@ -97,9 +97,9 @@ Peer-to-peer front end with WebRTC (WiFi or bluetooth)
 
 ### Tasks
 - [x] Set up [git repo](https://github.com/cjvuoksi/Mic-Runner)
-- [ ] Research technologies and approaches for Monday (report real-time on discord)
-- [ ] Split?
-- [ ] Roles
+- [x] Research technologies and approaches for Monday (report real-time on discord)
+- [x] ~~Split?~~
+- [x] Roles
 
 # Pitch
 Have you ever been in an audience where one or two microphones are passed around for questions? Imagine a solution that lets audience members use the microphone on their personal smartphone, with their voice broadcast directly over the rooms speakers. This would eliminate the need for "mic runners" or a single physical microphone being passed around. I'm imagining the audience could scan a qr code, or input a room pin and then tap to speak. 
