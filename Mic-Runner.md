@@ -1,22 +1,26 @@
-# Team
-| Name                 | Role                           | Assignment(s)        |
+# Organization and Role Requirements
+| Name                 | Role                           | Team(s)              |
 | -------------------- | ------------------------------ | -------------------- |
 | Quenton Barger       | Audio Designer                 | Participant          |
-| Charles Johnson      | Project Manager                | Participant          |
-| Molly Remer          | Lead UI/UX Designer            | Both                 |
-| Parker Shumard       | Chief Architect                |                      |
-| Daniel Spiesman      | WebRTC/R&D                     |                      |
-| Brixtin Walker       | Participant Lead               |                      |
-| Conner Wattles       | Product Manager / Testing & QA |                      |
-| Kaiden Williams      | Presenter Lead                 |                      |
+| Charles Johnson      | Project Manager                | -                    |
+| Molly Remer          | Lead UI/UX Designer            | -                    |
+| Parker Shumard       | Chief Architect                | -                    |
+| Daniel Spiesman      | WebRTC/R&D                     | Presenter            |
+| Brixtin Walker       | Participant Lead               | Participant          |
+| Conner Wattles       | Product Manager / Testing & QA | -                    |
+| Kaiden Williams      | Presenter Lead                 | Presenter            |
 
-Role Requirements
+## Organization Chart
+
+![OrgChart drawio-2](https://github.com/user-attachments/assets/d0fa866e-70de-4051-a27d-21db00333277)
+
+## Role Requirements
 
 Project Manager (Charles):
 
-* Manage communication between Participant and Presenter Teams
-* Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
-* 
+* Final word on project deliverables
+* Manage communication between Participant, Quality, and Presenter Teams
+* Responsible for working with the CA to prioritize features and keep the project on schedule
 
 Chief Architect (Parker):
 
@@ -28,29 +32,40 @@ UI/UX (Molly):
 
 * Responsible for user interface and experience for participant and presenter views
 * Makes design decisions regarding Model classes
-Coordinates with UX/Front End to create a smooth user experience
-Responsible for persistence of data (Choosing SQL, or noSQL database, etc.)
-UI/UX/Front End Person (Trevor):
+* Coordinates with Presenter and Participant team leads to create a smooth user experience
+* Final word on UI decisions
 
-Responsible for the design and implementation of mobile application including View and Presenter classes
-Coordinates with Model person to create a smooth user experience
-Coordinates with Back End about the availability of API's to populate data
-Back End Persons (Alex & Rachael)
+Product Manager (Conner):
 
-Responsible for the implementation of a web server to populate our mobile front end with data
-Work together with Model Person to accurately represent model data and create API's for the front end
-Work together with Research & Development Team to find external tools that may be helpful and implement additional features
-Expected to either partner program or divide labor between themselves.
-Recommendation Algorithm (Emily):
+* Responsible for product testing, deployment, and quality assurance
+* Coordinates testing with Participant and Presenter Leads
+* Provides real-world feedback to guide feature development, reports to PM and CA
 
-Responsible to research ways to recommend books to users (i.e. data analysis, social-based, machine learning, etc.)
-Also responsible for additional features, time permitting, such as group chat
-Works closely with External API Manager
-External API Manager (Taetem):
+Participant Lead (Brixtin):
 
-Responsible to research external APIs and tools that can benefit the team (i.e. Amazon Web Services, Common Sense Media)
-Also responsible for additional features, time permitting, such as text analysis
-Works closely with Recommendation Algorithm Person
+* Responsible for the design and implementation of participant web page
+* Coordinates with UI/UX lead to create a smooth user experience
+* Coordinates with Product Manager to ensure quality
+* Coordinates with Presenter Lead to ensure peer-to-peer communication flows between participants and the presenter
+
+WebRTC/R&D (Daniel):
+
+* Responsible for peer-to-peer communication between participants and the presenter
+* Researches possible peer-to-peer technologies 
+* Responsible for the design and implementation of participant web page
+
+Presenter Lead (Kaiden):
+
+* Responsible for the design and implementation of presenter web page
+* Coordinates with UI/UX lead to create a smooth user experience
+* Coordinates with Product Manager to ensure quality
+* Coordinates with Participant Lead to ensure peer-to-peer communication flows between participants and the presenter
+
+Audio (Daniel):
+
+* Responsible for participant audio 
+* Researches ways to avoid audio feedback
+* Responsible for the design and implementation of presenter web page
 
 # Minutes
 
