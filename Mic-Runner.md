@@ -25,6 +25,7 @@ Project Manager (Charles):
 * Final word on project deliverables
 * Manage communication between Participant, Quality, and Presenter Teams
 * Responsible for working with the CA to prioritize features and keep the project on schedule
+* Ensures project deliverables are completed in a timely manner
 
 Chief Architect (Parker):
 
