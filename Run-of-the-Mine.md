@@ -38,4 +38,15 @@
  - Hayden Welton
  - David Thompson
 
+## Roles
+**Project Manager:** Ryan
+**Chief Architect:** David
+**UX Designer:** David
+**UI:** Rachel
+**Asset Aquisitioner:** Hayden, Sophie
+**Game Design:** Caleb, Ryan
+**Software Dev:** Rachel, David, Caleb, Ash, Ryan, Hayden, Sophie
+**Quality Assurance:** Ash
+**Database Guru:** Ash
+
 *Proposed by Joseph Wardle*
