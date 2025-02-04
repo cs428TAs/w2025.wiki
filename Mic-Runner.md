@@ -1,14 +1,14 @@
 # Team
-| Name                 | Role                 | Assignment(s)        |
-| -------------------- | -------------------- | -------------------- |
-| Quenton Barger       |                      |                      |
-| Charles Johnson      | Project Manager      |                      |
-| Molly Remer          | Lead UI Designer     |                      |
-| Parker Shumard       | Chief Architect      |                      |
-| Daniel Spiesman      |                      |                      |
-| Brixtin Walker       |                      |                      |
-| Conner Wattles       |                      |                      |
-| Kaiden Williams      |                      |                      |
+| Name                 | Role                           | Assignment(s)        |
+| -------------------- | ------------------------------ | -------------------- |
+| Quenton Barger       | Audio Designer                 |                      |
+| Charles Johnson      | Project Manager                |                      |
+| Molly Remer          | Lead UI/UX Designer            |                      |
+| Parker Shumard       | Chief Architect                |                      |
+| Daniel Spiesman      | WebRTC/R&D                     |                      |
+| Brixtin Walker       | Web Development                |                      |
+| Conner Wattles       | Product Manager/Presenter      |                      |
+| Kaiden Williams      | Testing/QA                     |                      |
 
 
 # Minutes
