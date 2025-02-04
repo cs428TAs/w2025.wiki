@@ -34,29 +34,26 @@ This project is part of *Sandbox*—a two-semester program where students work t
 ### Role Responsibilities  
 
 - **Project Manager: Tanner England**  
-  - Ensures project deliverables are completed on time.  
-  - Keeps team members aligned by defining tasks, holding regular meetings, and maintaining focus on objectives.  
-  - Tracks milestones, adjusts schedules as needed, and mitigates risks to keep the project on course.  
-  - Identifies challenges and ensures the team has the necessary resources and support.  
+  - **Responsibilities:** Oversees project timelines, milestones, and deliverables. Manages risks and ensures resources are available.  
+  - **Authority:** Final decision on project schedules and task assignments.  
+  - **Collaboration:** Communicates with all team members, holds regular check-ins, and ensures alignment with objectives.  
 
 - **Chief Architect: Nate Skonnard**  
-  - Designs and maintains a well-structured system architecture.  
-  - Makes final decisions on design choices.  
-  - Encourages collaboration between teams and works closely with the Project Manager.  
+  - **Responsibilities:** Designs and maintains overall system architecture, ensuring scalability and cohesion.  
+  - **Authority:** Final approval on architectural and design decisions.  
+  - **Collaboration:** Works closely with Backend Engineers, Frontend Engineer, and Project Manager.  
 
 - **Frontend Engineer: Tanner England**  
-  - Develops a responsive, scalable, and user-friendly frontend.  
-  - Works closely with Backend and UI/UX teams to ensure a cohesive user experience.  
-  - Builds reusable components to enhance maintainability and performance.  
+  - **Responsibilities:** Develops and maintains a responsive, scalable frontend with reusable components.  
+  - **Authority:** Makes decisions on frontend implementation and UI structure.  
+  - **Collaboration:** Works with Backend Engineers and UI/UX to ensure consistency.  
 
 - **Backend Engineers: Nate Skonnard & Carson Call**  
-  - Develop a secure, scalable, and efficient backend.  
-  - Design and implement APIs for seamless frontend integration.  
-  - Optimize database performance and ensure data security.  
-  - Align backend development with the overall system architecture.  
+  - **Responsibilities:** Build and maintain a secure, scalable backend, including APIs and database management.  
+  - **Authority:** Make decisions on backend structure and API design.  
+  - **Collaboration:** Work closely with the Chief Architect and Frontend Engineer for seamless integration.  
 
 - **Marketing & Sales: Grant Garner**  
-  - Develops and executes marketing strategies to increase product visibility.  
-  - Engages with potential customers and stakeholders to drive sales.  
-  - Gathers user feedback and market insights to refine product positioning.  
-  - Collaborates with the team to align marketing efforts with product development.  
+  - **Responsibilities:** Develops marketing strategies, drives user engagement, and handles outreach.  
+  - **Authority:** Leads decisions on marketing campaigns and sales approaches.  
+  - **Collaboration:** Works with the team to align messaging with product development.
