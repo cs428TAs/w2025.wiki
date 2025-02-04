@@ -34,7 +34,6 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Run of the Mine]]                              | 7
 11  | [[ShelfLife]]                                    | 5
 12   | [[Prism]]                                        | 1
-
 ∞   | DROPPED                                          | -         
 13   | ~~[[Example]]~~                                      | 0
 14   | ~~[[Intro (Convention Networking)]]~~                | 0
