@@ -1,15 +1,56 @@
 # Team
 | Name                 | Role                           | Assignment(s)        |
 | -------------------- | ------------------------------ | -------------------- |
-| Quenton Barger       | Audio Designer                 |                      |
-| Charles Johnson      | Project Manager                |                      |
-| Molly Remer          | Lead UI/UX Designer            |                      |
+| Quenton Barger       | Audio Designer                 | Participant          |
+| Charles Johnson      | Project Manager                | Participant          |
+| Molly Remer          | Lead UI/UX Designer            | Both                 |
 | Parker Shumard       | Chief Architect                |                      |
 | Daniel Spiesman      | WebRTC/R&D                     |                      |
-| Brixtin Walker       | Web Development                |                      |
-| Conner Wattles       | Product Manager/Presenter      |                      |
-| Kaiden Williams      | Testing/QA                     |                      |
+| Brixtin Walker       | Participant Lead               |                      |
+| Conner Wattles       | Product Manager / Testing & QA |                      |
+| Kaiden Williams      | Presenter Lead                 |                      |
 
+Role Requirements
+
+Project Manager (Charles):
+
+* Manage communication between Participant and Presenter Teams
+* Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
+* 
+
+Chief Architect (Parker):
+
+* Final word on technical design decisions
+* Responsible for creating coherent design across all features
+* Communicates directly with each team and with the PM
+
+UI/UX (Molly):
+
+* Responsible for user interface and experience for participant and presenter views
+* Makes design decisions regarding Model classes
+Coordinates with UX/Front End to create a smooth user experience
+Responsible for persistence of data (Choosing SQL, or noSQL database, etc.)
+UI/UX/Front End Person (Trevor):
+
+Responsible for the design and implementation of mobile application including View and Presenter classes
+Coordinates with Model person to create a smooth user experience
+Coordinates with Back End about the availability of API's to populate data
+Back End Persons (Alex & Rachael)
+
+Responsible for the implementation of a web server to populate our mobile front end with data
+Work together with Model Person to accurately represent model data and create API's for the front end
+Work together with Research & Development Team to find external tools that may be helpful and implement additional features
+Expected to either partner program or divide labor between themselves.
+Recommendation Algorithm (Emily):
+
+Responsible to research ways to recommend books to users (i.e. data analysis, social-based, machine learning, etc.)
+Also responsible for additional features, time permitting, such as group chat
+Works closely with External API Manager
+External API Manager (Taetem):
+
+Responsible to research external APIs and tools that can benefit the team (i.e. Amazon Web Services, Common Sense Media)
+Also responsible for additional features, time permitting, such as text analysis
+Works closely with Recommendation Algorithm Person
 
 # Minutes
 
