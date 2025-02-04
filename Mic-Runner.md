@@ -61,7 +61,7 @@ Presenter Lead (Kaiden):
 * Coordinates with Product Manager to ensure quality
 * Coordinates with Participant Lead to ensure peer-to-peer communication flows between participants and the presenter
 
-Audio (Daniel):
+Audio (Quenton):
 
 * Responsible for participant audio 
 * Researches ways to avoid audio feedback
