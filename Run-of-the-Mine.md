@@ -36,6 +36,6 @@
  - Ryan Jensen
  - Caleb Calderwood
  - Hayden Welton
- - David T
+ - David Thompson
 
 *Proposed by Joseph Wardle*
