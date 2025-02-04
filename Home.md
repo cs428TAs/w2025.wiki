@@ -33,10 +33,11 @@ After the deadline for proposals are in, students will put their names on lists 
 9  | [[Quikvote]]                                      | 6
 10  | [[Run of the Mine]]                              | 7
 11  | [[ShelfLife]]                                    | 5
+12   | [[Prism]]                                        | 1
+
 ∞   | DROPPED                                          | -         
-12   | ~~[[Example]]~~                                      | 0
-13   | ~~[[Intro (Convention Networking)]]~~                | 0
-14   | ~~[[Prism]]~~                                        | 0
+13   | ~~[[Example]]~~                                      | 0
+14   | ~~[[Intro (Convention Networking)]]~~                | 0
 15   | ~~[[Mom's Kitchen]]~~                                | 0
 16   | ~~[[Drink Your Water]]~~                             | 0
 17  | ~~[[Goal Tracker]]~~                                  | 0
