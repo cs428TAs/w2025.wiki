@@ -27,6 +27,7 @@ Elaine
 
 Jaclyn
 
+* Data team lead - associated coordination/managerial tasks
 * Activities and deliverables responsible for
 * Any "gatekeeper" (approval/decision) authority
 * Management/communication lines with other team members
@@ -49,7 +50,7 @@ Clayton
 Hayden
 
 * UI/UX head designer
-* Customer interfacing and satisfaction
+* Customer interfacing/satisfaction, user requirements
 * Frontend Product Manager
 * Communicates with end user as well as other team members
 
@@ -63,6 +64,7 @@ Olivia
 Yirang
 
 * Front end team lead - associated coordination/managerial tasks
+* Primary front end architect
 * Developing and implementing UI
 * API integration with backend
 
@@ -70,18 +72,21 @@ Yirang
 
 Jonathan
 
+* Back end team lead - associated coordination/managerial tasks
 * Activities and deliverables responsible for
 * Any "gatekeeper" (approval/decision) authority
 * Management/communication lines with other team members
 
 Matheus
 
+* Chief Architect
 * Activities and deliverables responsible for
 * Any "gatekeeper" (approval/decision) authority
 * Management/communication lines with other team members
 
 Rebekah
 
+* General Project Manager
 * Activities and deliverables responsible for
 * Any "gatekeeper" (approval/decision) authority
 * Management/communication lines with other team members
