@@ -31,11 +31,9 @@
 
 ## Team Members
  - Rachel George
- - Sophie Welton
  - Ash Hammond
  - Ryan Jensen
  - Caleb Calderwood
- - Hayden Welton
  - David Thompson
 
 ## Roles
@@ -43,9 +41,8 @@
 - **Chief Architect:** David
 - **UX Designer:** David
 - **UI:** Rachel
-- **Asset Aquisitioner:** Hayden, Sophie
 - **Game Design:** Caleb, Ryan
-- **Software Dev:** Rachel, David, Caleb, Ash, Ryan, Hayden, Sophie
+- **Software Dev:** Rachel, David, Caleb, Ash, Ryan
 - **Quality Assurance:** Ash
 - **Database Guru:** Ash
 
