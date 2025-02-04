@@ -13,12 +13,14 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 * Matheus Plinta
 * Elaine Prathiksha
 * Clayton Sharp
+* Hayden Welton
+* Sophie Welton
 
 ## Organization
 
 | Team | Front end | Back end | Data |
 | ---- | --------- | -------- | ---- |
-| Members | <ul><li>Clayton</li><li>Olivia</li><li>Yirang</li></ul> | <ul><li>Jonathan</li><li>Matheus</li><li>Rebekah</li></ul> | <ul><li>Caleb</li><li>Elaine</li><li>Jaclyn</li></ul> |
+| Members | <ul><li>Clayton</li><li>Hayden</li><li>Olivia</li><li>Yirang</li></ul> | <ul><li>Jonathan</li><li>Matheus</li><li>Rebekah</li></ul> | <ul><li>Caleb</li><li>Elaine</li><li>Jaclyn</li><li>Sophie</li></ul> |
 | Team Lead | Yirang | Jonathan | Jaclyn |
 
 # Tech Stack
