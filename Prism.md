@@ -31,7 +31,7 @@ This project is part of *Sandbox*—a two-semester program where students work t
 ### Org Chart
 ![Concept map](https://github.com/user-attachments/assets/5f210779-9719-4379-a346-46117e540f0a)
 
-### Role Requirements  
+### Role Responsibilities  
 
 - **Project Manager: Tanner England**  
   - Ensures project deliverables are completed on time.  
