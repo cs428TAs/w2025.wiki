@@ -2,6 +2,10 @@
 
 PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, is an app that helps users to view healthcare prices for specific procedures at hospitals in their area. The goal is to coalesce and unify data that is currently publicly available but not yet easily accessible. Proposed by Rebekah Daniels.
 
+# Deliverables
+
+1. 
+
 # Team
 
 * Jonathan Ballard
@@ -30,7 +34,7 @@ Each subteam will decide their own tech stack. We will use AWS for hosting.
 * Front end: Tailwind CSS, React, TS
 * Back end: AWS API Gateway?
 
-# Deliverables
+# MVP
 
 1: PriceMD Hello World - we have a website which can call our API, and our API returns something
 
