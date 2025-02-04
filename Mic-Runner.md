@@ -12,9 +12,13 @@
 
 ## Organization Chart
 
-![OrgChart drawio-2](https://github.com/user-attachments/assets/d0fa866e-70de-4051-a27d-21db00333277)
+![OrgChart drawio-4](https://github.com/user-attachments/assets/7c23dea5-17c0-443d-a597-4ea2a48b1592)
 
 ## Role Requirements
+
+Mic Runner will have four teams. The management team consists of the project manager and chief architect. The participant team is responsible for the web page for participants (i.e., audience members). They will handle both the audio input and web page. The quality team ensures UI/UX consistency across pages and general product quality. Furthermore, they will coordinate product design decisions to reflect real-world needs and/or wants, collecting feedback from real-world testers. The presenter team is responsible for the web page for presenters. They will coordinate the communication between the participant peer and the presenter peer, working closely with the participant team to define the communication interface. Both web page teams have a research member who will focus on issues that will likely be pertinent to the respective pages. 
+
+~~The Book Recommendation App is broken into roughly four teams. The Management Team includes the Project Manager and Chief Architect. The Front End Team is responsible for the mobile front end in Android. The Front End Team will design and implement the Views and Presenters, and work closely with our floater Model Team member. The Back End Team will design and implement a server with APIs accessible to the mobile Front End. The Back End Team will also work closely with our floater Model Team member. Our floater Model Team member is responsible to ensure the integrity and persistence of the model data used on both the Front End and Back End Teams, which is why she will act as a "floater". The Research & Development Team is responsible for implementing features that take more time to develop (not necessarily part of minimum viable product) and to discover tools, such as external API's that may be helpful.~~
 
 Project Manager (Charles):
 
