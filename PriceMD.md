@@ -4,7 +4,8 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 
 # Deliverables
 
-1. 
+1. [[PriceMD]]
+2. [[Org Chart and Role Descriptions]]
 
 # Team
 
