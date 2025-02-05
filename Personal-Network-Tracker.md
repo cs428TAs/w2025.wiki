@@ -28,3 +28,8 @@ Have you ever had the burning desire to quantify and map out your connections? A
 - Nathaniel Gerlek
 
 Concept originally proposed by Daniel Spiesman.
+
+## Deliverables
+
+### Deliverable 1
+- [Project Roles](https://github.com/webecke/PNT/blob/main/docs/roles.md)
