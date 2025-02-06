@@ -26,5 +26,5 @@ The appeal of a project like this is that it's very easy to create the core syst
 - Brandon Paul
 
 ## Org Chart
-![Hell Boggle Org Chart](https://github.com/user-attachments/assets/4dd60553-684e-40ad-9d66-a6bea8c0c08f)
+![Hell Boggle Org Chart (1)](https://github.com/user-attachments/assets/c457b925-0106-4a44-9d46-d3a397313014)
 
