@@ -23,17 +23,17 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1  | [[Dog Mutual]]                                    | 6
-2   | [[Frasgird]]                                     | 5
-3  | [[PriceMD]] (fka [[GoodRX for Hospital Costs]])                 | 9
-4  | [[Hell Boggle]]                                   | 7
-5  | [[LiftBuilder]]                                   | 5
-6  | [[March Madness Matrix]]                          | 6
-7  | [[Mic Runner]]                                    | 8
-8   | [[Personal Network Tracker]]                     | 4
-9  | [[Quikvote]]                                      | 6
-10  | [[Run of the Mine]]                              | 7
-11  | [[ShelfLife]]                                    | 5
-12   | [[Prism]]                                        | 1
+2  | [[Frasgird]]                                      | 5
+3  | [[Hell Boggle]]                                   | 7
+4  | [[LiftBuilder]]                                   | 5
+5  | [[March Madness Matrix]]                          | 5
+6  | [[Mic Runner]]                                    | 8
+7   | [[Personal Network Tracker]]                     | 4
+8 | [[PriceMD]] (fka [[GoodRX for Hospital Costs]])    | 11
+9   | [[Prism]]                                        | 1
+10  | [[Quikvote]]                                     | 6
+11  | [[Run of the Mine]]                              | 5
+12  | [[ShelfLife]]                                    | 5
 ∞   | DROPPED                                          | -         
 13   | ~~[[Example]]~~                                      | 0
 14   | ~~[[Intro (Convention Networking)]]~~                | 0
