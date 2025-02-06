@@ -68,25 +68,25 @@ Yirang
 * Developing and implementing UI
 * API integration with backend
 
-### Back End -- !! INCOMPLETE
+### Back End --
 
 Jonathan
 
-* Back end team lead - associated coordination/managerial tasks
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* Back end team lead
+* Make decisions with Architect on the stack and design of backend deliverables
+* Divvy up tasks for the backend team and pull in other developers as needed
+* Can report on progress in backend to Project Manager (who happens to also be on the backend team)
 
 Matheus
 
-* Chief Architect
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* Chief Architect/Backend developer
+* Make overall design for contracts between code from the three teams
+* Contact point for software design questions between teams
+* Communicates with project manager and other team leads as needed to make sure software design is on track
 
 Rebekah
 
-* General Project Manager
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* General Project Manager/Backend developer
+* Manages team meetings and follows up on deliverable progress, conducts status reports
+* Helps steer project progress to make sure it lines up with end-user requirements
+* Communicates with team leads for tracking progress 
