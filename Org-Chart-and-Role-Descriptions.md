@@ -21,7 +21,7 @@ Caleb
 
 Elaine
 
-* Data automation
+* Coordinates with Sophie to implement data automation
 * Build, test, and maintain scalable data 
 * Extract, transform, and load data from various sources into centralized system
 
@@ -36,7 +36,7 @@ Jaclyn
 
 Sophie
 
-* Data automation - web scraping
+* Coordinates with Elaine to implement data automation
 * Build, test, and maintain scalable data 
 * Extract, transform, and load data from various sources into centralized system
 
