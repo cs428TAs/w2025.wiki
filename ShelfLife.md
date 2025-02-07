@@ -4,7 +4,6 @@ Are you tired of throwing away food because it expired before you could use it? 
 With **ShelfLife**, you can:
 - **Track Your Inventory**: Keep an approximate inventory of your pantry, fridge, and freezer. Add items manually or update your stock easily by logging meals you’ve made.
 - **Stay Ahead of Expirations**: Get notified when items are approaching their expiration dates, so you can plan to use them before it’s too late.
-- **Organize Your Recipes**: Save your favorite recipes and link them to the ingredients in your inventory. Plan meals effortlessly while automatically updating your pantry.
 - **Reduce Food Waste and Save Money**: By knowing what you have and using it efficiently, you’ll cut down on unnecessary grocery trips and wasted food.
 
 Whether you’re a busy professional, a home cook, or someone looking to save money and live more sustainably, **ShelfLife** is your go-to kitchen companion. Simplify your meal planning, stay organized, and make the most of every ingredient in your pantry.
