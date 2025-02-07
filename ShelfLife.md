@@ -8,7 +8,7 @@ With **ShelfLife**, you can:
 
 Whether you’re a busy professional, a home cook, or someone looking to save money and live more sustainably, **ShelfLife** is your go-to kitchen companion. Simplify your meal planning, stay organized, and make the most of every ingredient in your pantry.
 
-Take control of your kitchen with **ShelfLife**. Your food deserves better—and so do you.
+Take control of your kitchen with **ShelfLife**. Your food deserves better -- and so do you.
 
 ## Summary of Features
 - **ShelfLife** lets users input what food they have in their inventory and their expiration dates.
