@@ -11,20 +11,19 @@ Whether you’re a busy professional, a home cook, or someone looking to save mo
 Take control of your kitchen with **ShelfLife**. Your food deserves better—and so do you.
 
 ## Summary of Features
-- Scan receipts to auto-import items to your digital inventory, or enter items yourself
-- **ShelfLife** estimates the expiration dates based on the food type, but the user can adjust the dates at any time
-- Add recipes to your cookbook and **ShelfLife** will tell you what ingredients you're missing
-- Tell **ShelfLife** which recipes you've made and your inventory will be automatically adjusted, or manually adjust your inventory after you eat
+- **ShelfLife** lets users input what food they have in their inventory and their expiration dates.
+- Users will be able to see their food items in order of how soon they will expire.
+- Users can see what foods will expire soon with notifications when they log in.
 
 ## Possible Architectures
 ### Frontend
-I have lots of experience with React/Javascript so I would prefer to build the front-end with React or Next.js. 
+Built with React and Tailwind CSS
 ### Backend
-I've built several backend services with Express.js (shoutout to CS 260) but I'm interested in learning more about C#. If anyone interested in this app has C# experience, we can consider that for our backend; otherwise, I'd like to stick to Express.js to keep things easy.
+DynamoDB through AWS (subject to change)
 ### Infrastructure
-GitHub pages is super easy and free for hosting the frontend, that's my preference. But if we see this app making us millions, we can consider an AWS S3 & CloudFront setup. We can use AWS ECS (probably cheaper) or EC2 (definitely easier) for the backend.
+Still subject to change, but we are debating using AWS, GitHub Pages, DynamoDB, and/or Render for front-end and back-end
 
-*Proposed by Beau Yancey*
+*Proposed by Beau Yancey* (no longer a part of the team, but his memory will live on through us)
 
 
 ## Team members: 
