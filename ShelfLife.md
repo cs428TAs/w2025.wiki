@@ -33,6 +33,9 @@ Amber jarvi, Elle Kelsey, Jonghyuk Lee, Benjamin Peek, Jacob Williams
 Chief Architect/Project Manager: Benjamin Peek
 
 - Submit hours log
+- Assign tasks
+- Check in with team members
+- Decide on technologies and features with team
 
 ### Front End:   
 UI/UX: Johghyuk Lee   
