@@ -35,5 +35,7 @@ In previous courses, I have built and trained lightweight neural networks for va
 - Planned: Python Model trained using TensorFlow or PyTorch in Google Colab and exported to be hosted on Streamlit Community Cloud. Historical Data can be stored in DynabmoDB or even googlesheets for free using the sheets API. Data sourced from Kaggle datasets. e.g. [2013-2024 CBB Dataset](https://www.kaggle.com/datasets/andrewsundberg/college-basketball-dataset)
 - Possible: More robust hosting options (e.g., AWS) for scalability.
 
+## Organization
+![image](https://github.com/user-attachments/assets/64c01ef8-d43c-433a-888c-989005d43875)
 
 Posted by Jayden Allen
