@@ -5,8 +5,7 @@ _<-- back to [[PriceMD]]_
 
 PriceMD is split into three sub-teams: data, front end, and back end. 
 
-![image](https://github.com/user-attachments/assets/da0e56a3-23c6-4452-b96b-4720c02dfeb9)
-
+![org_chart_2 drawio](https://github.com/user-attachments/assets/7c4d02f2-239d-4b26-b7e5-497f861cec45)
 
 ## Roles
 Here are the role requirements for each team member, organized by sub-team:
@@ -70,7 +69,7 @@ Yirang
 * Developing and implementing UI
 * API integration with backend
 
-### Back End --
+### Back End
 
 Jonathan
 
