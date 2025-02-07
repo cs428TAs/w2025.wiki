@@ -32,6 +32,17 @@ Team members:
 Amber jarvi, Elle Kelsey, Jonghyuk Lee, Benjamin Peek, Jacob Williams
 
 Roles and Responsibilities:
+Chief Architect/Project Manager: Benjamin Peek
+
+- Submit hours log
+
+Front End:   
+UI/UX: Johghyuk Lee   
+Logic/Functionality: Jacob Williams  
+Support: Benjamin Peek	  
+Back End:   
+Database Architect/Designer: Elle Kelsey  
+Database Architect/Designer: Amber Jarvi
 
 Org Chart:
 ![ShelfLife Official Org chart](https://github.com/user-attachments/assets/3eaa0857-5a2b-4396-9d87-271a36a28459)
