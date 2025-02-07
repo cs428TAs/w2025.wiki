@@ -11,32 +11,34 @@ PriceMD is split into three sub-teams: data, front end, and back end.
 ## Roles
 Here are the role requirements for each team member, organized by sub-team:
 
-### Data -- !! INCOMPLETE
+### Data
 
 Caleb
 
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* Collecting data from diverse sources
+* Build, test, and maintain scalable data 
+* Extract, transform, and load data from various sources into centralized system
 
 Elaine
 
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* Data automation
+* Build, test, and maintain scalable data 
+* Extract, transform, and load data from various sources into centralized system
 
 Jaclyn
 
 * Data team lead - associated coordination/managerial tasks
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
 * Management/communication lines with other team members
+* Cleaning and analysing duplicated data
+* Building data pipeline
+* Build, test, and maintain scalable data 
+* Extract, transform, and load data from various sources into centralized system
 
 Sophie
 
-* Activities and deliverables responsible for
-* Any "gatekeeper" (approval/decision) authority
-* Management/communication lines with other team members
+* Data automation - web scraping
+* Build, test, and maintain scalable data 
+* Extract, transform, and load data from various sources into centralized system
 
 ### Front End
 
