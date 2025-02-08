@@ -42,7 +42,7 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 
 ## Role Responsibilities
 | Role | Description |
-| ------------------ |
+| --------|---------- |
 | Project Manager | Responsible to writing and uploading the week status report. Facilitates task responsibilities and cooperation between developers. Helps manage project schedule. Assists where needed in development. |
 | Chief Architect | Makes executive decisions on application architecture and technologies. Helps provide interfaces between components and modules. |
 | Front React Developer | a |
