@@ -68,3 +68,6 @@ to power decision making for a workout matrix given a list of supported workout 
 * Nikolas Earl
 * Rebekah Erikson
 * Sam Gwilliam
+
+#### Status Report Sheets
+Here is the link to our [Google Sheets Status Report Document](https://docs.google.com/spreadsheets/d/1VMLRq3GxQAx8LIbiEp9HbNdlwPugz9VBBv_JFtljLOc/edit?usp=sharing). 
