@@ -30,7 +30,7 @@ Still subject to change, but we are debating using AWS, GitHub Pages, DynamoDB, 
 Amber jarvi, Elle Kelsey, Jonghyuk Lee, Benjamin Peek, Jacob Williams
 
 ## Roles and Responsibilities:
-Chief Architect/Project Manager: Benjamin Peek
+Project Manager: Benjamin Peek
 
 - Submit hours log
 - Assign tasks
@@ -43,7 +43,8 @@ Logic/Functionality: Jacob Williams
 Support: Benjamin Peek	  
 ### Back End:   
 Database Architect/Designer: Elle Kelsey  
-Database Architect/Designer: Amber Jarvi
+Chief Architect and Database Architect/Designer: Amber Jarvi
+- Understand the technologies of the project and decide on what tools are used
 
 ## Org Chart:
 ![ShelfLife Official Org chart](https://github.com/user-attachments/assets/234ff9c3-bfc0-40b9-b857-c1523ffe3986)
