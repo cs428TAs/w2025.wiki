@@ -17,6 +17,7 @@ TBD
 1. **Back End - TBD**
 
 # Org Chart
-![](cs428.Org.Chart.drawio.pdf)
+[Dog Mutual Org Chart.pdf](https://github.com/user-attachments/files/18721845/Dog.Mutual.Org.Chart.pdf)
+
 # Status Reports
 [2/2/2025-2/8/2025](https://docs.google.com/spreadsheets/d/1FZsrUYQ2G_EWddlwRojRgtIKLI7MWYnB/edit?gid=146753629#gid=146753629)
