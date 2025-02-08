@@ -51,3 +51,10 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | AWS Tech | a |
 | Pipeline Developer | a |
 | Testing Specialist | a |
+
+# Status Reports
+
+|Week #| File |
+|---|---|
+|1| [Feb 3 - Feb 8](https://docs.google.com/spreadsheets/d/1lBKaezIj6AnhSl-XFYGY43lEZvi5Ce5d/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
+|2| [Feb 9 - Feb 15]()
