@@ -45,9 +45,9 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | ------------------ |
 | Project Manager | Responsible to writing and uploading the week status report. Facilitates task responsibilities and cooperation between developers. Helps manage project schedule. Assists where needed in development. |
 | Chief Architect | Makes executive decisions on application architecture and technologies. Helps provide interfaces between components and modules. |
-| Front React Developer | |
-| Database Developer | |
-| Backend Developer | |
-| AWS Tech | |
-| Pipeline Developer | |
-| Testing Specialist | |
+| Front React Developer | a |
+| Database Developer | a |
+| Backend Developer | a |
+| AWS Tech | a |
+| Pipeline Developer | a |
+| Testing Specialist | a |
