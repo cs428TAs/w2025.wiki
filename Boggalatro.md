@@ -13,7 +13,7 @@ My pitch is to basically do the same thing, but with the game Boggle at its core
 Boggle is a simple game where you're given a 4x4 grid of letters and have to spell words on them by connecting the letters together, and you earn more points the longer words you find. It's a simple loop that's extremely easy to understand, and it's also rife for fun modifiers in the style of Balatro. You could have modifiers like getting double score if you spell a color, or a modifier that lets any vowel count for any other vowel, or you could over time modify your dice to only have S, E, N, and L, and then spell SENSELESSNESS every round and get a billion points.
 
 ## Architectures
-The appeal of a project like this is that it's very easy to create the core system, but after we do we can spend however much time we like designing and implementing wacky fun modifiers and polishing up the experience. As such we could really pick any game engine, but I think Unity or Godot would work well.
+We will be using Unity and C#
 
 
 ## Team
