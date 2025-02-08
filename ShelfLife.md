@@ -1,3 +1,6 @@
+# STATUS REPORT (Week 1 Tab on bottom):
+https://docs.google.com/spreadsheets/d/1t1zoXlqJrVvwITzym82DjBUmSIlezVNZnBDLGqX1G9M/edit?usp=sharing
+
 ## Pitch
 Are you tired of throwing away food because it expired before you could use it? Do you struggle to keep track of what’s in your pantry and plan meals efficiently? Meet **ShelfLife**, the smart pantry management app designed to simplify your kitchen and reduce food waste.
 
