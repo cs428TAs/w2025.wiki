@@ -46,4 +46,5 @@ Database Architect/Designer: Elle Kelsey
 Database Architect/Designer: Amber Jarvi
 
 ## Org Chart:
-![ShelfLife Official Org chart](https://github.com/user-attachments/assets/3eaa0857-5a2b-4396-9d87-271a36a28459)
+![ShelfLife Official Org chart](https://github.com/user-attachments/assets/234ff9c3-bfc0-40b9-b857-c1523ffe3986)
+
