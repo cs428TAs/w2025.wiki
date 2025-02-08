@@ -1,4 +1,4 @@
-# HELL BOGGLE
+# Boggalatro
 ## Pitch
 There's a game called Balatro that's become super popular over the past year. The core system is basically just playing poker hands, but the game has a ton of depth because it layers a bunch of modifiers to the game that synergize with each other in fun ways. 
 
