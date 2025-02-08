@@ -45,7 +45,7 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | --------|---------- |
 | Project Manager | Responsible to writing and uploading the week status report. Facilitates task responsibilities and cooperation between developers. Helps manage project schedule. Assists where needed in development. |
 | Chief Architect | Makes executive decisions on application architecture and technologies. Helps provide interfaces between components and modules. |
-| Front React Developer | a |
+| Front React Developer | Develops frontend code, especially client-facing elements |
 | Database Developer | Creates an interface for the database for the backend. Manages database implementation and functionality. |
 | Backend Developer | a |
 | AWS Tech | Manages AWS resources and configurations. Responsible for ensuring uptime, security, and scalability from said resources. |
