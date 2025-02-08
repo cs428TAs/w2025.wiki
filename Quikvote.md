@@ -48,7 +48,7 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | Front React Developer | a |
 | Database Developer | Creates an interface for the database for the backend. Manages database implementation and functionality. |
 | Backend Developer | a |
-| AWS Tech | a |
+| AWS Tech | Manages AWS resources and configurations. Responsible for ensuring uptime, security, and scalability from said resources. |
 | Pipeline Developer | a |
 | Testing Specialist | Responsible for creating testing infrastructure as well as the actual tests for both the front the front end and back end  |
 
