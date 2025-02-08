@@ -15,7 +15,7 @@ Boggle is a simple game where you're given a 4x4 grid of letters and have to spe
 We will be using Unity and C#
 
 ## Report
-8 Feb 2025 - https://docs.google.com/spreadsheets/d/1UyPEtivTCaUJjXR9VuTYHvVkPvFcxoWBqn59hi7Ohbw/edit?usp=sharing
+[8 Feb 2025](https://docs.google.com/spreadsheets/d/1UyPEtivTCaUJjXR9VuTYHvVkPvFcxoWBqn59hi7Ohbw/edit?usp=sharing)
 
 ## Team
 - Luke Marley
