@@ -21,6 +21,14 @@ TBD
 
 
 ## Role Requirements
+| Role               | Responsibilities |
+|--------------------|----------------|
+| **Project Manager** | Writes weekly status report. Organizes team meetings and ensures that deliverables are on track. Assists in development where needed. |
+| **Chief Architect** | Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed. |
+| **UI/UX Designer** | Makes decisions about website/application layout. Designs the user experience and ensures designs are implemented in code. |
+| **Frontend Developer** | Develops frontend code and works with UI/UX designer to ensure that the experience is consistent and as designed. |
+| **Backend Developer** | Develops backend code, including any database and API implementations. |
+
 * Project Manager - Writes weekly status report. Organizes team meetings and ensures that deliverables are on track. Assists in development where needed.
 * Chief Architect - Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed.
 * UI/UX Designer - Makes decisions about website/application layout. Designs the user experience and ensures designs are implemented in code.
