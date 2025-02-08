@@ -38,11 +38,17 @@
 
 ## Roles
 - **Project Manager:** Ryan
+
+Manage logistical and organizational elements of project, ultimate responsibility for deliverables
 - **Chief Architect:** David
 - **UX Designer:** David
 - **UI:** Rachel
 - **Game Design:** Caleb, Ryan
+
+Design a gameplay experience that is enjoyable, cohesive, and can be implemented by the team with the resources available
 - **Software Dev:** Rachel, David, Caleb, Ash, Ryan
+
+Write code for the project software in coordination with other team members
 - **Quality Assurance:** Ash
 - **Database Guru:** Ash
 
