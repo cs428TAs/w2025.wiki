@@ -8,12 +8,12 @@
 | Name                 | Role                           | Team(s)              |
 | -------------------- | ------------------------------ | -------------------- |
 | Quenton Barger       | Audio Designer                 | Participant          |
-| Charles Johnson      | Project Manager                | -                    |
-| Molly Remer          | Lead UI/UX Designer            | -                    |
-| Parker Shumard       | Chief Architect                | -                    |
+| Charles Johnson      | Project Manager                | Manager              |
+| Molly Remer          | Lead UI/UX Designer            | Quality              |
+| Parker Shumard       | Chief Architect                | Manager              |
 | Daniel Spiesman      | WebRTC/R&D                     | Presenter            |
 | Brixtin Walker       | Participant Lead               | Participant          |
-| Conner Wattles       | Product Manager / Testing & QA | -                    |
+| Conner Wattles       | Product Manager / Testing & QA | Quality              |
 | Kaiden Williams      | Presenter Lead                 | Presenter            |
 
 ### Organization Chart
