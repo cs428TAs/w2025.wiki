@@ -2,7 +2,6 @@
 ## Pitch
 There's a game called Balatro that's become super popular over the past year. The core system is basically just playing poker hands, but the game has a ton of depth because it layers a bunch of modifiers to the game that synergize with each other in fun ways. 
 
-![image](https://github.com/user-attachments/assets/8cae1634-cec4-4c02-a620-d3bd009b2c29)
 ![image](https://github.com/user-attachments/assets/ba23bc63-b2a6-4efd-a721-1a31549ce9e5)
 ![image](https://github.com/user-attachments/assets/0f8f37cd-5f83-43f2-ad3f-7200d72560b2)
 
@@ -15,6 +14,8 @@ Boggle is a simple game where you're given a 4x4 grid of letters and have to spe
 ## Architectures
 We will be using Unity and C#
 
+## Report
+https://docs.google.com/spreadsheets/d/1UyPEtivTCaUJjXR9VuTYHvVkPvFcxoWBqn59hi7Ohbw/edit?usp=sharing
 
 ## Team
 - Luke Marley
