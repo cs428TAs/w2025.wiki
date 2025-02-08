@@ -38,4 +38,5 @@ In previous courses, I have built and trained lightweight neural networks for va
 ## Organization
 ![image](https://github.com/user-attachments/assets/64c01ef8-d43c-433a-888c-989005d43875)
 
-![Status Reports](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing)
+## Status Reports
+[Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing)
