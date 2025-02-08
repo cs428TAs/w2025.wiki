@@ -36,3 +36,18 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 - Clara Li
 - Austin Hillyard
 - Matthew Nelson
+
+## Organization Chart
+![Quikvote org chart](https://github.com/user-attachments/assets/eeb49967-f78b-46f6-bf14-a590eac795a7)
+
+## Role Responsibilities
+| Role | Description |
+| ------------------ |
+| Project Manager |  |
+| Chief Architect |  |
+| Front React Developer | |
+| Database Developer | |
+| Backend Developer | |
+| AWS Tech | |
+| Pipeline Developer | |
+| Testing Specialist | |
