@@ -28,3 +28,15 @@ The appeal of a project like this is that it's very easy to create the core syst
 ## Org Chart
 ![Hell Boggle Org Chart (1)](https://github.com/user-attachments/assets/c457b925-0106-4a44-9d46-d3a397313014)
 
+## Roles and Responsibilities
+
+*Note:* Higher level roles reserve the right and responsibility to perform the duties of lower level roles as needed.
+
+Role | Responsibilities
+:---: | ---
+Project Manager | Drafts and submits the weekly status reports. Schedules and hosts team meetings. Makes goals and deadlines for the team.
+Chief Architect | Designs project systems and code architecture. Helps PM Coordinate with Art Team
+Technical Artist | Creates actual game assets for visuals.
+UI/UX Designer | Helps make flow and visuals of the game maintain cohesion, helps Technical Artist with visuals as well.
+Software Engineer | Implements system designs and gameplay elements for their respective section (Game Logic, Shop Logic, etc.).
+
