@@ -38,7 +38,7 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 - Matthew Nelson
 
 ## Organization Chart
-![Quikvote org chart](https://github.com/user-attachments/assets/eeb49967-f78b-46f6-bf14-a590eac795a7)
+![Quikvote org chart](https://github.com/user-attachments/assets/12b1a408-a6e1-43e7-a828-9fad8ead6cb5)
 
 ## Role Responsibilities
 | Role | Description |
