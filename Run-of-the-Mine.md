@@ -52,7 +52,11 @@
 - **Software Dev:** Rachel, David, Caleb, Ash, Ryan
   - Write code for the project software in coordination with other team members
 - **Quality Assurance:** Ash
+  - Bugtest the game and other areas of code for any and all possible bugs.
+  - Set up unit tests for automated testing of the code.
+  - Make sure everything would be easy for the average user to understand.
 - **Database Guru:** Ash
+  - set up and maintain databases as needed for the project.
 
 ### Org Chart
 ![image](https://github.com/user-attachments/assets/e5a8978a-3ab3-41f7-ac27-879411e9af44)
