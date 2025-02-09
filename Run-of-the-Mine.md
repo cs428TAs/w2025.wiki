@@ -52,4 +52,5 @@
 - **Quality Assurance:** Ash
 - **Database Guru:** Ash
 
-*Proposed by Joseph Wardle*
+### Org Chart
+![image](https://github.com/user-attachments/assets/e5a8978a-3ab3-41f7-ac27-879411e9af44)
