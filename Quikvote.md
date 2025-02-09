@@ -47,7 +47,7 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | Chief Architect | Makes executive decisions on application architecture and technologies. Helps provide interfaces between components and modules. |
 | Front React Developer | Develops frontend code, especially client-facing elements |
 | Database Developer | Creates an interface for the database for the backend. Manages database implementation and functionality. |
-| Backend Developer | a |
+| Backend Developer | Responsible for the backend development of the application, including implementing API routes for all frontend needs. |
 | AWS Tech | Manages AWS resources and configurations. Responsible for ensuring uptime, security, and scalability from said resources. |
 | Pipeline Developer | a |
 | Testing Specialist | Responsible for creating testing infrastructure as well as the actual tests for both the front the front end and back end  |
