@@ -28,6 +28,8 @@
 	- *Minimalist Tile Graphics*: Simple geometry, distinct color palettes.
 	- *Basic Character*: Let's avoid character animation. Perhaps a Paper Mario style player?
 	- *Emphasis on Game Feel*: Use screen shake, sound cues, and other programmer hacks to convey impact instead of complex animations.
+## Status Reports
+[Status Report 2/8](https://docs.google.com/spreadsheets/d/17T0avE8mOxJcjsQULDiICiszfGiC_iue/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
 
 ## Team Members
  - Rachel George
