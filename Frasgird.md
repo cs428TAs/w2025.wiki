@@ -34,3 +34,7 @@ Lead Game Designer | Maintains creative cohesion. Designs gameplay loops and dic
 Story Director | Creates lore, plot, and story elements. Provides foundational material for the creative direction.
 Software Developer | Implements system designs and gameplay elements for their respective section (colony, space exploration, so on).
 Graphic Designer | Produces art assets according to the creative direction laid out by the Lead Game Designer and Story Directors.
+
+# Status Reports
+
+[February 8th](https://github.com/user-attachments/files/18723175/frasgird-status-week-1.xlsx)
