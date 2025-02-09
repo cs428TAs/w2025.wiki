@@ -33,3 +33,6 @@ Concept originally proposed by Daniel Spiesman.
 
 ### Deliverable 1
 - [Project Roles](https://github.com/webecke/PNT/blob/main/docs/roles.md)
+
+## Status Reports
+- [8 Feb 2025](https://docs.google.com/spreadsheets/d/1hlaMMBSy7hyMdAtmG2taDLhBiAJARPVs/edit?usp=sharing&ouid=102185616732544850895&rtpof=true&sd=true)
