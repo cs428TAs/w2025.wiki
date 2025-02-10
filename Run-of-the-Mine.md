@@ -60,5 +60,7 @@
 - **Database Guru:** Ash
   - set up and maintain databases as needed for the project.
 
+Github page for game: https://github.com/wifijoe/run-of-the-mine
+
 ### Org Chart
 ![image](https://github.com/user-attachments/assets/e5a8978a-3ab3-41f7-ac27-879411e9af44)
