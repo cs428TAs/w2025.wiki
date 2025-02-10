@@ -6,11 +6,11 @@ Enter **LiftBuilder**, an application that powers decision-making at the gym. Us
 
 ## Team
 
-* Austin Warnick
 * Talmage Bird
 * Nikolas Earl
 * Rebekah Erikson
 * Sam Gwilliam
+* Austin Warnick
 
 
 ## Deliverables
