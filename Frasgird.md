@@ -10,11 +10,13 @@ Proposed by Bruce Webster
 
 # Team
 
-- Erik Vagil
+
 - Axel Castro
-- David Weatherford
 - Davi Fernandes
 - Andrew Jergensen
+- Erik Vagil
+- David Weatherford
+
 
 # Organization
 
