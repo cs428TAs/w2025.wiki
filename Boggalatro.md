@@ -18,13 +18,13 @@ We will be using Unity and C#
 [8 Feb 2025](https://docs.google.com/spreadsheets/d/1UyPEtivTCaUJjXR9VuTYHvVkPvFcxoWBqn59hi7Ohbw/edit?usp=sharing)
 
 ## Team
-- Luke Marley
-- Joseph Wartle
+- Tanner Atkin
 - Ryan Baxter
 - Will Clayton
-- Tanner Atkin
-- Garrett Vance
+- Luke Marley
 - Brandon Paul
+- Garrett Vance
+- Joseph Wartle
 
 ## Org Chart
 ![Hell Boggle Org Chart (1)](https://github.com/user-attachments/assets/c457b925-0106-4a44-9d46-d3a397313014)
