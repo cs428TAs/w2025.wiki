@@ -47,6 +47,7 @@
 - **UX Designer:** David
   - Responsible for designing user flow and general layout for optimal user experience
 - **UI:** Rachel
+  - Responsible for designing and coding the visual elements for the website, ensuring it is user-friendly and aesthetically pleasing
 - **Game Design:** Caleb, Ryan
   - Design a gameplay experience that is enjoyable, cohesive, and can be implemented by the team with the resources available
 - **Software Dev:** Rachel, David, Caleb, Ash, Ryan
