@@ -4,6 +4,8 @@
 
 # Deliverables
 
+[Project Requirements](https://docs.google.com/document/d/1PVb0UQ3PFBgRcXGDsru5Wx8dWGTLQ8Hx9XyS108szyI/edit?usp=sharing)
+
 ## Organization and Role Requirements
 | Name                 | Role                           | Team(s)              |
 | -------------------- | ------------------------------ | -------------------- |
