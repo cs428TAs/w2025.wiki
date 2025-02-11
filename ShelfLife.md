@@ -52,4 +52,6 @@ Chief Architect and Database Architect/Designer: Amber Jarvi
 
 ## Org Chart:
 ![ShelfLife Official Org chart](https://github.com/user-attachments/assets/234ff9c3-bfc0-40b9-b857-c1523ffe3986)
+## Requirements:
+https://docs.google.com/document/d/1skzIixYOMOkXOdYGnebYooIpuO54Ri4qI9Fvfgj4Hrk/edit?usp=sharing
 
