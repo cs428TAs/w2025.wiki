@@ -13,8 +13,8 @@ TBD
 6. **Beau Yancey**
 
 ## Development Components/Programs
-1. **Front End - TBD**
-1. **Back End - TBD**
+1. *Front End - React*
+1. *Back End - Node.js with express*
 
 ## Org Chart
 ![cs428 Org Chart (2)](https://github.com/user-attachments/assets/1dc91596-047f-46c3-a3d0-1477e4766f32)
