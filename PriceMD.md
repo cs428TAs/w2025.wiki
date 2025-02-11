@@ -15,8 +15,8 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 
 # Team Meeting Notes
 
-1. 2/3/25
-1. 2/10/25
+1. [[Meeting Feb 3]]
+1. [[Meeting Feb 10]]
 
 # Team
 
