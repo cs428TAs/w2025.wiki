@@ -6,6 +6,7 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 
 1. [[PriceMD]]
 2. [[Org Chart and Role Descriptions]]
+3. [[PriceMD Requirements]]
 
 # Status Reports
 
