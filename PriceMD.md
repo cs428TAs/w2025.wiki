@@ -13,6 +13,11 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 1. [Status Report 01](https://docs.google.com/spreadsheets/d/1cZ4LXeTV3S00Pz9lm8xZKp_AMnXf4fXDFTqaPEXEi4g/edit?gid=1579776387#gid=1579776387)
 2. [Status Report 02](https://docs.google.com/spreadsheets/d/1EmQMT5-jD0JcR-klSKo0AQlhO1VMsrL44wr1Pcrccmc/edit?gid=1579776387#gid=1579776387)
 
+# Team Meeting Notes
+
+1. 2/3/25
+1. 2/10/25
+
 # Team
 
 * Jonathan Ballard
