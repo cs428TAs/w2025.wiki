@@ -1,7 +1,7 @@
 # Prism: Competitive Benchmarking for Developer Productivity & Performance  
 
 ## Pitch  
-Prism empowers tech leadership to unlock actionable insights into developer productivity by offering free internal metrics and premium benchmarking against industry standards. It’s the ultimate tool for optimizing development processes and staying competitive in a fast-paced market. Explore more on our [landing page(https://www.get-prism.com/)].  
+Prism empowers tech leadership to unlock actionable insights into developer productivity by offering free internal metrics and premium benchmarking against industry standards. It’s the ultimate tool for optimizing development processes and staying competitive in a fast-paced market. Explore more on our [[landing page](https://www.get-prism.com/)].  
 
 ### Idea  
 Many companies struggle to evaluate developer productivity due to a lack of comprehensive insights and industry benchmarks, leading to inefficiencies, poor resource allocation, and missed opportunities for improvement. Current solutions are expensive and fail to provide comparative data, leaving leadership without the context needed to optimize workflows and make informed decisions. Prism solves this by offering actionable insights through a combination of free internal metrics and premium anonymized benchmarking, helping organizations improve efficiency, scale effectively, and maintain a competitive edge.  
