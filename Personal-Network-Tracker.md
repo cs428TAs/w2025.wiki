@@ -22,10 +22,10 @@ Have you ever had the burning desire to quantify and map out your connections? A
 
 ## Team Members
 
-- Ammon Harps
-- Dallin Webecke
-- John Stewart
 - Nathaniel Gerlek
+- Ammon Harps
+- John Stewart
+- Dallin Webecke
 
 Concept originally proposed by Daniel Spiesman.
 
