@@ -1,12 +1,12 @@
 # Table of Contents
 - [Pitch](#Pitch)
-- [Summary of features](#Summary of features (crossed out ones are already implemented))
-- [Current Architecture](#Current Architecture)
+- [Summary of features](#Summary-of-features-(crossed-out-ones-are-already-implemented))
+- [Current Architecture](#Current-Architecture)
 - [Team](#Team)
- - [Organization Chart](#Organization Chart)
- - [Roles](#Role Responsibilities)
+ - [Organization Chart](#Organization-Chart)
+ - [Roles](#Role-Responsibilities)
 - [Requirements](#Requirements)
-- [Status Reports](#Status Reports)
+- [Status Reports](#Status-Reports)
 
 # Pitch
 Struggling to decide what to do with friends? Whether it’s picking a restaurant, movie, or activity, **QuikVote** makes group decisions fast and fair. Simply create a vote room, share it, and let everyone vote simultaneously. Don’t like the options? Add a new one in seconds! Once the votes are in, the results are clear, and you can get on with your plans. Make decisions effortlessly with QuikVote—the quick, easy solution to group indecision!
