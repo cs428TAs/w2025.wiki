@@ -34,5 +34,5 @@ Concept originally proposed by Daniel Spiesman.
 ### Deliverable 1
 - [Project Roles](https://github.com/webecke/PNT/blob/main/docs/roles.md)
 
-## Status Reports
-Weekly status reports can be found [here](https://drive.google.com/drive/folders/1zrXq3KTEv6eTu1FGUTJEr_qhArs4DXin?usp=drive_link).
+## Weekly Status Reports
+- [8 Feb 2025](https://docs.google.com/spreadsheets/d/1hlaMMBSy7hyMdAtmG2taDLhBiAJARPVs/edit?usp=sharing&ouid=102185616732544850895&rtpof=true&sd=true)
