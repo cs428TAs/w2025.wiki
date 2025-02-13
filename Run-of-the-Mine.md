@@ -32,10 +32,10 @@
 [Status Report 2/8](https://docs.google.com/spreadsheets/d/17T0avE8mOxJcjsQULDiICiszfGiC_iue/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
 
 ## Team Members
+ - Caleb Calderwood
  - Rachel George
  - Ash Hammond
  - Ryan Jensen
- - Caleb Calderwood
  - David Thompson
 
 ## Roles
