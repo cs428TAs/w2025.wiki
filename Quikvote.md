@@ -30,12 +30,12 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 - AWS, EC2
 
 # Team
-- Josh Hendershot
-- Garett Whimple
 - Connor Ellis
-- Clara Li
+- Josh Hendershot
 - Austin Hillyard
+- Clara Li
 - Matthew Nelson
+- Garett Whimple
 
 ## Organization Chart
 ![Quikvote org chart](https://github.com/user-attachments/assets/12b1a408-a6e1-43e7-a828-9fad8ead6cb5)
