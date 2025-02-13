@@ -70,12 +70,29 @@ For Quikvote, we have identified several features that are more quality of life 
 
 ## Prototype Demo (3/10)
 - **Anonymous Voting**: Allows users to join a room without logging in. Maybe keep the login requirement for moderators though.
+    - **Nicknames**: Allow/Require anonymous users to enter a nickname so that their name can show up for future result formats.
 - **Shareable Link / QR Code**: To make it easier for users to join, have a shareable link and/or a QR code that can be displayed once in the room.
-- **Clearer and more Specific Results**: Currently Quikvote only displays the ordering of the results, we would like more detail on the results such as the number of votes for each option, and potentially who voted for what.
+    - The ability to click a button while in the room, that pulls up a QR image popup, as well as a URL link with a copy or share button you can click.
+- **Clearer and more Specific Results**: Currently Quikvote only displays the ordering of the results, we would like more detail on the results such as the number of votes for each option as a default, and potentially who voted for what.
+- **Ability to unlock vote**: Users can unlock their vote selection after locking in.
+- **Back-end in TypeScript**: The back-end is to be refactored into TypeScript to improve coherency between different back end developers.
 
 ## Work in Progress Demo (3/24)
+- **Moderator Options Architecture**: An architecture that allows the moderator/host to choose specific options for the voting room. These can affect both the voting method and options therein, as well as how the results are displayed.
+    - **Results Options**: Options that limit and expand what information
+        - Number of runner ups: Choose how many runner up options to display on the result screen, default would be all.
+        - Show number of votes: Choose whether to show how many votes each option received
+        - Show who voted for what: Choose whether to show what users voted for what via their nickname. (If this option is turned on, entering a nickname would be mandatory)
+    - **Voting Options**: Options that determine how the vote is carried out and decided
+        - Number of votes allotted: Change how many votes each user gets
+        - Unique Selections required: Change whether or not users can vote for the same option multiple times if they have multiple votes.
 
 ## Final Product Demo (4/14)
+- **More Voting Options**: More complex voting options available for users
+    - Rank Voting: Allows users to rank their selections, and assign a score value for each rank used to calculate results.
+    - Options Round: Add a pre vote round where users can submit options before voting begins. Can specify a limit.
+    - Timer: Add a timer functionality that limits the amount of time users have to vote before automatically locking in.
+    - Vote for User: Specify an option where everyone can vote for one of the users present in the room.
 
 # Status Reports
 
