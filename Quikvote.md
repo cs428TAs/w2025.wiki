@@ -3,8 +3,8 @@
 - [Summary of features](#Summary-of-features-(crossed-out-ones-are-already-implemented))
 - [Current Architecture](#Current-Architecture)
 - [Team](#Team)
- - [Organization Chart](#Organization-Chart)
- - [Roles](#Role-Responsibilities)
+    - [Organization Chart](#Organization-Chart)
+    - [Roles](#Role-Responsibilities)
 - [Requirements](#Requirements)
 - [Status Reports](#Status-Reports)
 
