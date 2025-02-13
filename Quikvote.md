@@ -62,6 +62,21 @@ This was the project I did for CS260. Here's a [demo](https://startup.quikvote.c
 | Pipeline Developer | Setting up a CI/CD pipeline with GitHub actions that deploy the website continually. Also implementing a linting/ type checking system |
 | Testing Specialist | Responsible for creating testing infrastructure as well as the actual tests for both the front the front end and back end  |
 
+# Requirements
+
+## Overview
+
+For Quikvote, we have identified several features that are more quality of life and improve the user's interaction with the app. Those tasks will be prioritized for the early demos, and later on if time and technology allows, we will focus on adding additional functionality in different types of voting logic and methods.
+
+## Prototype Demo (3/10)
+- **Anonymous Voting**: Allows users to join a room without logging in. Maybe keep the login requirement for moderators though.
+- **Shareable Link / QR Code**: To make it easier for users to join, have a shareable link and/or a QR code that can be displayed once in the room.
+- **Clearer and more Specific Results**: Currently Quikvote only displays the ordering of the results, we would like more detail on the results such as the number of votes for each option, and potentially who voted for what.
+
+## Work in Progress Demo (3/24)
+
+## Final Product Demo (4/14)
+
 # Status Reports
 
 |Week #| File |
