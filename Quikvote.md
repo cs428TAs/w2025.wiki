@@ -83,13 +83,13 @@ For Quikvote, we have identified several features that are more quality of life 
         - Number of runner ups: Choose how many runner up options to display on the result screen, default would be all.
         - Show number of votes: Choose whether to show how many votes each option received
         - Show who voted for what: Choose whether to show what users voted for what via their nickname. (If this option is turned on, entering a nickname would be mandatory)
-    - **Voting Options**: Options that determine how the vote is carried out and decided
+    - **Voting Options**: Options that determine how the vote is carried out and decided. At this point, only [Score Voting](https://en.wikipedia.org/wiki/Score_voting) is implemented.
         - Number of votes allotted: Change how many votes each user gets
-        - Unique Selections required: Change whether or not users can vote for the same option multiple times if they have multiple votes.
 
 ## Final Product Demo (4/14)
 - **More Voting Options**: More complex voting options available for users
-    - Rank Voting: Allows users to rank their selections, and assign a score value for each rank used to calculate results.
+    - [Approval Voting](https://en.wikipedia.org/wiki/Approval_voting): Users can vote once for as many or as few options as they like.
+    - [Rank Voting](https://en.wikipedia.org/wiki/Ranked_voting): Users rank their selections, which are assigned a score value used to calculate results.
     - Options Round: Add a pre vote round where users can submit options before voting begins. Can specify a limit.
     - Timer: Add a timer functionality that limits the amount of time users have to vote before automatically locking in.
     - Vote for User: Specify an option where everyone can vote for one of the users present in the room.
