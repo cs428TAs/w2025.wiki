@@ -37,8 +37,10 @@
  - Ash Hammond
  - Ryan Jensen
  - David Thompson
+## Project Deliverables
+[Requirements Document](https://docs.google.com/document/d/1hwtuyOwTlbTyzsjRejHc6Not2h5vpmyKmz0eoHi0YU4/edit?usp=sharing)
 
-## Roles
+## Team Roles
 - **Project Manager:** Ryan
 
   - Manage logistical and organizational elements of project, ultimate responsibility for deliverables
