@@ -16,7 +16,8 @@ We will be using Unity and C#
 
 ## Report
 [8 Feb 2025](https://docs.google.com/spreadsheets/d/1UyPEtivTCaUJjXR9VuTYHvVkPvFcxoWBqn59hi7Ohbw/edit?usp=sharing)
-[15 Feb 2025] (https://docs.google.com/spreadsheets/d/1SK1SxDdqXYPWi9uszVmGJQRgfG9Kp4rt7BdKqv9JfaI/edit?usp=sharing)
+
+[15 Feb 2025](https://docs.google.com/spreadsheets/d/1SK1SxDdqXYPWi9uszVmGJQRgfG9Kp4rt7BdKqv9JfaI/edit?usp=sharing)
 
 ## Team
 - Tanner Atkin
