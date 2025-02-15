@@ -43,3 +43,5 @@ Technical Artist | Creates actual game assets for visuals.
 UI/UX Designer | Helps make flow and visuals of the game maintain cohesion, helps Technical Artist with visuals as well.
 Software Engineer | Implements system designs and gameplay elements for their respective section (Game Logic, Shop Logic, etc.).
 
+## [Requirements Doc](https://docs.google.com/document/d/18Z5zJ9lrFw1G7B7ABahx5NjOxEkoEr2JGxcciEdYIXM/edit?usp=sharing)
+
