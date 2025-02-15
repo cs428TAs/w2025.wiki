@@ -38,5 +38,17 @@ In previous courses, I have built and trained lightweight neural networks for va
 ## Organization
 ![image](https://github.com/user-attachments/assets/64c01ef8-d43c-433a-888c-989005d43875)
 
+## Roles
+| Role                      | Responsibilities                                       |
+|---------------------------|-------------------------------------------------------|
+| Project Lead              | Writes weekly status reports and organizes team meetings. Tracks project deadlines and leads communication between frontend and backend teams. Assists in development when necessary. |
+| Chief Architect/Frontend Engineer  | Makes final decisions on the technology stack and development structure. Makes sure that the project follows best architectural practices. Leads the team in maintaining performance, and UI/UX design. |
+| Frontend/Cloud Engineer   | Develops and maintains the frontend code. Works with the chief architect to meet UI/UX specifications. Works on development about the website layout. |
+| AI/Deep Learning Engineer | Designs, develops, and optimizes the March Madness AI model. Works on training and deploying the learning model. Collaborates with the testing engineer to make sure accurate predictions are made. |
+| AI/Testing Engineer       | Develops and runs tests to make sure the AI model functions correctly. Validates performance, accuracy, and reliability. Helps with training data cleansing/accuracy. |
+
+## Project Requirements
+[Project Requirements](https://docs.google.com/document/d/13wdHFDAk-xR0zj1AvLY1ksaPS3oHuxwKBvj_Cx8qZsA/edit?usp=sharing)
+
 ## Status Reports
 [Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing)
