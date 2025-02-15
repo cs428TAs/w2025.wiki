@@ -38,6 +38,7 @@
 
 ## Status Reports
 [Status Report 2/8](https://docs.google.com/spreadsheets/d/17T0avE8mOxJcjsQULDiICiszfGiC_iue/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
+[Status report 2/15](https://docs.google.com/spreadsheets/d/1sOtqtuVvocfRKuOdtyvi9IgWs2oaUrSd/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
 
 
 ## Project Deliverables
