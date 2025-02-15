@@ -29,6 +29,9 @@ TBD
 | **Frontend Developer** | Develops frontend code and works with UI/UX designer to ensure that the experience is consistent and as designed. |
 | **Backend Developer** | Develops backend code, including any database and API implementations. |
 
+## Project Requirements
+[Dog Mutual Project Requirements](https://docs.google.com/document/d/1BOsHMc5mDb7Na4i7qnpW2Ak5Z79GqKZCZeFNLNKsUbo/edit?usp=sharing)
+
  
 ## Status Reports
 [2/2/2025-2/8/2025](https://docs.google.com/spreadsheets/d/1FZsrUYQ2G_EWddlwRojRgtIKLI7MWYnB/edit?gid=146753629#gid=146753629)
