@@ -21,7 +21,7 @@ Enter **LiftBuilder**, an application that powers decision-making at the gym. Us
 
 ## Status Reports
 
-* [Status Report (2/1/2025 - 2/8/2025)](https://docs.google.com/spreadsheets/d/1VMLRq3GxQAx8LIbiEp9HbNdlwPugz9VBBv_JFtljLOc/edit?usp=sharing) 
+* [Status Report Document](https://docs.google.com/spreadsheets/d/1VMLRq3GxQAx8LIbiEp9HbNdlwPugz9VBBv_JFtljLOc/edit?usp=sharing) 
 
 
 ***
