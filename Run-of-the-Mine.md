@@ -28,8 +28,6 @@
 	- *Minimalist Tile Graphics*: Simple geometry, distinct color palettes.
 	- *Basic Character*: Let's avoid character animation. Perhaps a Paper Mario style player?
 	- *Emphasis on Game Feel*: Use screen shake, sound cues, and other programmer hacks to convey impact instead of complex animations.
-## Status Reports
-[Status Report 2/8](https://docs.google.com/spreadsheets/d/17T0avE8mOxJcjsQULDiICiszfGiC_iue/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
 
 ## Team Members
  - Caleb Calderwood
@@ -37,8 +35,16 @@
  - Ash Hammond
  - Ryan Jensen
  - David Thompson
+
+## Status Reports
+[Status Report 2/8](https://docs.google.com/spreadsheets/d/17T0avE8mOxJcjsQULDiICiszfGiC_iue/edit?usp=sharing&ouid=116080890026599872889&rtpof=true&sd=true)
+
+
 ## Project Deliverables
 [Requirements Document](https://docs.google.com/document/d/1hwtuyOwTlbTyzsjRejHc6Not2h5vpmyKmz0eoHi0YU4/edit?usp=sharing)
+
+## Notes and Design Documents 
+[Design Discussion Document](https://docs.google.com/document/d/1d8nhvarL7gpYoYkGzuNW_aV7DIV6VeCSR_LUY7dT_Nk/edit?usp=sharing)
 
 ## Team Roles
 - **Project Manager:** Ryan
