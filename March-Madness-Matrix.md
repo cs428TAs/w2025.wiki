@@ -51,4 +51,5 @@ In previous courses, I have built and trained lightweight neural networks for va
 [Project Requirements](https://docs.google.com/document/d/13wdHFDAk-xR0zj1AvLY1ksaPS3oHuxwKBvj_Cx8qZsA/edit?usp=sharing)
 
 ## Status Reports
-[Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing)
+[Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing), 
+[Feb. 15](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=905850798#gid=905850798)
