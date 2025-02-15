@@ -1,7 +1,7 @@
 ## Roster
 - Jayden Allen
-- Joseph Nelson
 - Jonah Kunzler
+- Joseph Nelson
 - Jared Rodriguez
 - Mario Rodriguez
 
