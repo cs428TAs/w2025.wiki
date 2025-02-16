@@ -37,6 +37,14 @@ Story Director | Creates lore, plot, and story elements. Provides foundational m
 Software Developer | Implements system designs and gameplay elements for their respective section (colony, space exploration, so on).
 Graphic Designer | Produces art assets according to the creative direction laid out by the Lead Game Designer and Story Directors.
 
+# Documentation
+
+## Requirements
+
+[Click here to see the requirements document.](https://docs.google.com/document/d/1-N5r_IUJdMu5DE0rz_lJh5uocLh0u16TjhxnnHC4Yro/edit?usp=sharing)
+
 # Status Reports
 
-[February 8th](https://github.com/user-attachments/files/18723175/frasgird-status-week-1.xlsx)
+[February 8th](https://docs.google.com/spreadsheets/d/1hoarlh1cgjRZDZLbuHR_XEek8_5UTy3a/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+
+[February 15th](https://docs.google.com/spreadsheets/d/1b8Nhn0IcAV6UgxZqAdlmo-1Mk1_D4hLu/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
