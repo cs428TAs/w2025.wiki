@@ -29,7 +29,7 @@ This project is part of *Sandbox*—a two-semester program where students work t
 ## Status Reports
 [[Prism ‐ Feb 8, 2025]]
 
-[[Prism ‐ Feb 15, 2025]]
+[Prism ‐ Feb 15, 2025](https://docs.google.com/spreadsheets/d/1zbv-woIEQi9Jmx-cXWiawAp7GF7bB4-B9Jtd3d_bT9U/edit?usp=sharing)
 
 
 ## Deliverables
