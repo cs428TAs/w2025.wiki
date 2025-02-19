@@ -5,6 +5,8 @@ https://shelflife-41qo.onrender.com/
 https://docs.google.com/spreadsheets/d/1t1zoXlqJrVvwITzym82DjBUmSIlezVNZnBDLGqX1G9M/edit?usp=sharing
 ## (Feb 15, 2025):
 https://docs.google.com/spreadsheets/d/1AZ6WrW0PD-zB6Cj1vPQJN6-bFQ1TuwQE/edit?usp=sharing&ouid=106028123273991928897&rtpof=true&sd=true
+## (Feb 22, 2025):
+https://docs.google.com/spreadsheets/d/1SUrY1GCSS0a6k4fy1FhwmPg24yZQB9YJ/edit?usp=sharing&ouid=106028123273991928897&rtpof=true&sd=true
 
 ## Pitch
 Are you tired of throwing away food because it expired before you could use it? Do you struggle to keep track of what’s in your pantry and plan meals efficiently? Meet **ShelfLife**, the smart pantry management app designed to simplify your kitchen and reduce food waste.
