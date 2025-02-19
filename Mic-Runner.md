@@ -6,7 +6,7 @@
 # Deliverables
 
 - [Project Requirements](https://docs.google.com/document/d/1PVb0UQ3PFBgRcXGDsru5Wx8dWGTLQ8Hx9XyS108szyI/edit?usp=sharing)
-- <details> <summary> <a href="https://lucid.app/lucidchart/033516df-9c01-4abe-bbfe-5229e720fe65/edit?viewport_loc=-160%2C-469%2C3208%2C1925%2C0_0&invitationId=inv_048854ef-2c84-404e-98c4-195167626d4d"> PERT chart </a> </summary> Image </details>
+- <details> <summary> <a href="https://lucid.app/lucidchart/033516df-9c01-4abe-bbfe-5229e720fe65/edit?viewport_loc=-160%2C-469%2C3208%2C1925%2C0_0&invitationId=inv_048854ef-2c84-404e-98c4-195167626d4d"> PERT chart </a> </summary> <img src="https://github.com/user-attachments/assets/3a5823b5-f37d-415d-86d1-2d0cde6699f0"/> </details>
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1GSdwsAt8fEPywOsIkiYSRoRjD5f47kjcozV4jH7WSI8/edit?usp=sharing)
 
 ## Organization and Role Requirements
