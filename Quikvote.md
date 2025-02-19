@@ -94,9 +94,16 @@ For Quikvote, we have identified several features that are more quality of life 
     - Timer: Add a timer functionality that limits the amount of time users have to vote before automatically locking in.
     - Vote for User: Specify an option where everyone can vote for one of the users present in the room.
 
+# Charts
+
+## PERT Chart
+
+## GANT Chart
+
 # Status Reports
 
 |Week #| File |
 |---|---|
 |1| [Feb 3 - Feb 8](https://docs.google.com/spreadsheets/d/1lBKaezIj6AnhSl-XFYGY43lEZvi5Ce5d/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
-|2| [Feb 9 - Feb 15](https://docs.google.com/spreadsheets/d/1wkMmSuplgj7wfN-E8XKiTV8053_wLC5i/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true)
+|2| [Feb 9 - Feb 15](https://docs.google.com/spreadsheets/d/1wkMmSuplgj7wfN-E8XKiTV8053_wLC5i/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
+|3| [Feb 16 - Feb 22](https://docs.google.com/spreadsheets/d/1nns_1XM3J3OvhV16yblGfrnAQH_bChb8/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
