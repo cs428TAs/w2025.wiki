@@ -5,9 +5,9 @@
 
 # Deliverables
 
-[Project Requirements](https://docs.google.com/document/d/1PVb0UQ3PFBgRcXGDsru5Wx8dWGTLQ8Hx9XyS108szyI/edit?usp=sharing)
-Pert Chart
-[Gantt Chart](https://docs.google.com/spreadsheets/d/1GSdwsAt8fEPywOsIkiYSRoRjD5f47kjcozV4jH7WSI8/edit?usp=sharing)
+- [Project Requirements](https://docs.google.com/document/d/1PVb0UQ3PFBgRcXGDsru5Wx8dWGTLQ8Hx9XyS108szyI/edit?usp=sharing)
+- Pert Chart
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/1GSdwsAt8fEPywOsIkiYSRoRjD5f47kjcozV4jH7WSI8/edit?usp=sharing)
 
 ## Organization and Role Requirements
 | Name                 | Role                           | Team(s)              |
@@ -23,9 +23,17 @@ Pert Chart
 
 ### Organization Chart
 
+<details>
+<summary> View Chart </summary>
+
+
 ![OrgChart drawio](https://github.com/user-attachments/assets/b5e6f674-67f0-4cc6-b60c-120fcf80350f)
+</details>
 
 ### Role Requirements
+<details>
+<summary> View Requirements </summary>
+
 
 Mic Runner will have four teams. The management team consists of the project manager and chief architect. The participant team is responsible for the web page for participants (i.e., audience members). They will handle both the audio input and web page. The quality team ensures UI/UX consistency across pages and general product quality. Furthermore, they will coordinate product design decisions to reflect real-world needs and/or wants, collecting feedback from real-world testers. The presenter team is responsible for the web page for presenters. They will coordinate the communication between the participant peer and the presenter peer, working closely with the participant team to define the communication interface. Both web page teams have a research member who will focus on issues that will likely be pertinent to the respective pages. 
 
@@ -81,16 +89,23 @@ Audio (Quenton):
 * Researches ways to avoid audio feedback
 * Responsible for the design and implementation of presenter web page
 
+</details>
+
 ---
 
 # Pitch
 Have you ever been in an audience where one or two microphones are passed around for questions? Imagine a solution that lets audience members use the microphone on their personal smartphone, with their voice broadcast directly over the rooms speakers. This would eliminate the need for "mic runners" or a single physical microphone being passed around. I'm imagining the audience could scan a qr code, or input a room pin and then tap to speak. 
 
 ## Possible features
+<details>
+<summary>Features: </summary>
+
 - Real-Time Audio Broadcasting: Audience members can use their smartphones as microphones, streaming their voice to the room's speakers in real-time.
 - Feedback and echo cancellation: AEC (acoustic echo cancellation) implementation to ensure clear audio quality
 - Push-to-talk: Mics only active when users press a button
 - Moderator Controls: muting users, moderating when the audience can speak, queuing questions
+
+</details>
 
 ## Possible Architectures
 - Local Wi-fi based architecture? bluetooth mesh network? for low latency
