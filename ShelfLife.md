@@ -61,3 +61,5 @@ Chief Architect and Database Architect/Designer: Amber Jarvi
 ## Requirements:
 https://docs.google.com/document/d/1skzIixYOMOkXOdYGnebYooIpuO54Ri4qI9Fvfgj4Hrk/edit?usp=sharing
 
+## Gantt Chart:
+https://docs.google.com/spreadsheets/d/1HaoGhbNG-W7WZwF0SKd8woo87Cdb3nzyUOrpn6fu1Jc/edit?usp=sharing
