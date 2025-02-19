@@ -45,3 +45,5 @@ Software Engineer | Implements system designs and gameplay elements for their re
 
 ## [Requirements Doc](https://docs.google.com/document/d/18Z5zJ9lrFw1G7B7ABahx5NjOxEkoEr2JGxcciEdYIXM/edit?usp=sharing)
 
+## [GANTT Chart](https://onedrive.live.com/editid=67CCAFF5963A9853!33346&resid=67CCAFF5963A9853!33346&ithint=file%2cxlsx&authkey=!AGqVyjvGR8K_jjA&wdo=2&cid=67ccaff5963a9853)
+
