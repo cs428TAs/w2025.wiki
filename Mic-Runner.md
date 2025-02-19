@@ -6,6 +6,8 @@
 # Deliverables
 
 [Project Requirements](https://docs.google.com/document/d/1PVb0UQ3PFBgRcXGDsru5Wx8dWGTLQ8Hx9XyS108szyI/edit?usp=sharing)
+Pert Chart
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1GSdwsAt8fEPywOsIkiYSRoRjD5f47kjcozV4jH7WSI8/edit?usp=sharing)
 
 ## Organization and Role Requirements
 | Name                 | Role                           | Team(s)              |
