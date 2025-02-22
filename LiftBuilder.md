@@ -17,7 +17,7 @@ Enter **LiftBuilder**, an application that powers decision-making at the gym. Us
 
 1. [[Organization Chart and Role Requirements]]
 2. [Project Requirements](https://docs.google.com/document/d/1WE6B4IY-HXAaGDWZcPiXICtM__c9MmIW7PW1nwTynbQ/edit?tab=t.0)
-3. [Pert Chart](https://lucid.app/lucidchart/226adb14-21a4-42b1-a75d-ae20fce90c0b/edit?viewport_loc=-473%2C-1082%2C3547%2C2594%2C0_0&invitationId=inv_b6ea9080-49a2-48d4-bf63-ff2a93354f82) and [Gantt Chart]()
+3. [Pert Chart](https://drive.google.com/file/d/1xy4_ePrJZ395N5d0Bjh2LiinNfAHCmoS/view?usp=drive_link) and [Gantt Chart]()
 
 ## Status Reports
 
