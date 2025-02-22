@@ -98,7 +98,10 @@ For Quikvote, we have identified several features that are more quality of life 
 
 ## PERT Chart
 
+![PERT Quikvote (1)](https://github.com/user-attachments/assets/6ed95101-e9f6-4e06-b5ed-e015d3da9c10)
+- Critical Path: 32 days
 ## GANT Chart
+![Quikvote Gantt chart](https://github.com/user-attachments/assets/ce4621da-4b3a-41d7-a01e-af0fda364412)
 
 # Status Reports
 
