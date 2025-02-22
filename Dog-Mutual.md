@@ -32,6 +32,8 @@ TBD
 ## Project Requirements
 [Dog Mutual Project Requirements](https://docs.google.com/document/d/1BOsHMc5mDb7Na4i7qnpW2Ak5Z79GqKZCZeFNLNKsUbo/edit?usp=sharing)
 
+[PERT Chart](https://drive.google.com/file/d/107wyAlmp5Xe1IVKTGxYMnwLnJzHP2HBH/view?usp=sharing)
+
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1VWil3bAI9YjnVOJpO3mynCL82xoDq2-YAAFR05UFT4E/edit?usp=drive_link)
 
  
