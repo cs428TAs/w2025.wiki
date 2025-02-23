@@ -45,6 +45,8 @@
 ## Project Deliverables
 [Requirements Document](https://docs.google.com/document/d/1hwtuyOwTlbTyzsjRejHc6Not2h5vpmyKmz0eoHi0YU4/edit?usp=sharing)
 
+[Pert Chart](https://drive.google.com/file/d/1ySHXcyAv87dUkhDcFcNr0pNampCdHGA_/view?usp=drive_link)
+
 ## Notes and Design Documents 
 [Design Discussion Document](https://docs.google.com/document/d/1d8nhvarL7gpYoYkGzuNW_aV7DIV6VeCSR_LUY7dT_Nk/edit?usp=sharing)
 
