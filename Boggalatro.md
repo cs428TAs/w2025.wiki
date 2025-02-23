@@ -19,6 +19,8 @@ We will be using Unity and C#
 
 [15 Feb 2025](https://docs.google.com/spreadsheets/d/1SK1SxDdqXYPWi9uszVmGJQRgfG9Kp4rt7BdKqv9JfaI/edit?usp=sharing)
 
+[22 Feb 2025](https://docs.google.com/spreadsheets/d/13djCBimbZt_eny4NCMoECI20mSVTqWi-6wBVcrVmOMw/edit?usp=sharing)
+
 ## Team
 - Tanner Atkin
 - Ryan Baxter
