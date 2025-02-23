@@ -43,8 +43,18 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 
 [Click here to see the requirements document.](https://docs.google.com/document/d/1-N5r_IUJdMu5DE0rz_lJh5uocLh0u16TjhxnnHC4Yro/edit?usp=sharing)
 
+## PERT Chart
+
+![Frasgird PERT Chart](https://github.com/user-attachments/assets/c1cc3d8c-d5c3-40cc-b444-96369fe4ad92)
+
+## Gantt Chart
+
+[Click here to see the Gantt chart.](https://docs.google.com/spreadsheets/d/1uZTi9HWztqxw1LXhfpM3CeHmBPaLMRmB41HXlbkAQos/edit?usp=sharing)
+
 # Status Reports
 
-[February 8th](https://docs.google.com/spreadsheets/d/1hoarlh1cgjRZDZLbuHR_XEek8_5UTy3a/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+[Week 1 | February 8th](https://docs.google.com/spreadsheets/d/1hoarlh1cgjRZDZLbuHR_XEek8_5UTy3a/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
 
-[February 15th](https://docs.google.com/spreadsheets/d/1b8Nhn0IcAV6UgxZqAdlmo-1Mk1_D4hLu/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+[Week 2 | February 15th](https://docs.google.com/spreadsheets/d/1b8Nhn0IcAV6UgxZqAdlmo-1Mk1_D4hLu/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+
+[Week 3 | February 22nd](https://docs.google.com/spreadsheets/d/1T-TQvIdwEfjIr2-tjSjFSGaqgoqI6p6W/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
