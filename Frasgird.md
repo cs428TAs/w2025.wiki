@@ -45,7 +45,7 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 
 ## PERT Chart
 
-![Frasgird PERT Chart](https://github.com/user-attachments/assets/c1cc3d8c-d5c3-40cc-b444-96369fe4ad92)
+![Frasgird PERT Chart](https://github.com/user-attachments/assets/296ef11e-1b5e-4942-9d21-83fbd4d7e9a3)
 
 ## Gantt Chart
 
