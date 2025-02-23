@@ -49,3 +49,5 @@ Software Engineer | Implements system designs and gameplay elements for their re
 
 ## [GANTT Chart](https://onedrive.live.com/edit?id=67CCAFF5963A9853!33346&resid=67CCAFF5963A9853!33346&ithint=file%2cxlsx&authkey=!AGqVyjvGR8K_jjA&wdo=2&cid=67ccaff5963a9853)
 
+## [PERT Chart](https://docs.google.com/presentation/d/1LZJFoDKyLy_Om5fSvF63UPRK6pM0AAFf3k5qQACphHo/edit?usp=sharing)
+
