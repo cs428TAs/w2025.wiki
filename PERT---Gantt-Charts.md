@@ -10,4 +10,4 @@
 
 <img width="1091" alt="PriceMD Gantt Chart" src="https://github.com/user-attachments/assets/a7599101-fc90-40c7-ab2b-103194eefe4a" />
 
-[link here](https://docs.google.com/spreadsheets/d/1Pn7wwamQ2LSLARB8SIPkNRucXBZQEjN48hsm4yLIum8/edit?gid=0#gid=0)
+[link here](https://docs.google.com/spreadsheets/d/1--FUGG773tVCsHVRArIR1pWEZDLA33ex5LMM3wIkZI4/edit?usp=sharing)
