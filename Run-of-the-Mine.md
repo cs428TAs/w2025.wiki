@@ -47,6 +47,8 @@
 
 [Pert Chart](https://drive.google.com/file/d/1ySHXcyAv87dUkhDcFcNr0pNampCdHGA_/view?usp=drive_link)
 
+[Gantt Chart](https://github.com/users/wifijoe/projects/1)
+
 ## Notes and Design Documents 
 [Design Discussion Document](https://docs.google.com/document/d/1d8nhvarL7gpYoYkGzuNW_aV7DIV6VeCSR_LUY7dT_Nk/edit?usp=sharing)
 
