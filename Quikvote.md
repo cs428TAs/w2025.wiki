@@ -6,6 +6,7 @@
     - [Organization Chart](#Organization-Chart)
     - [Roles](#Role-Responsibilities)
 - [Requirements](#Requirements)
+- [Charts](#Charts)
 - [Status Reports](#Status-Reports)
 
 # Pitch
