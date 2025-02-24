@@ -8,7 +8,7 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 2. [[Org Chart and Role Descriptions]]
 3. [[PriceMD Requirements]]
 4. [[PERT + Gantt Charts]]
-5. [Architecture Doc](https://lucid.app/lucidchart/50159be1-be4a-4053-92c4-462af12254cb/edit?viewport_loc=1154%2C276%2C2027%2C1202%2Czok3yUf69dyn&invitationId=inv_ee4e5949-6b8f-46aa-825a-33970df73a7c)
+5. Architecture and Design
 
 # Status Reports
 
