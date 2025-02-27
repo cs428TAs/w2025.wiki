@@ -54,7 +54,7 @@ In previous courses, I have built and trained lightweight neural networks for va
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1jvEJeoyPYBtV-UIC3jjTSrf29VpimTwFQ4_JS1WctiU/edit?usp=sharing)
 
 PERT Chart
-![image](https://github.com/user-attachments/assets/b74e7d69-1458-479c-a25d-d5d7c7731f5c)
+![Updated PERT](https://github.com/user-attachments/assets/dd173da6-8031-4420-8c58-e9356ee0b42c)
 
 
 ## Status Reports
