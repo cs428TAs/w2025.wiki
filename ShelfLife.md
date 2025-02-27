@@ -67,4 +67,4 @@ https://docs.google.com/document/d/1skzIixYOMOkXOdYGnebYooIpuO54Ri4qI9Fvfgj4Hrk/
 https://docs.google.com/spreadsheets/d/1HaoGhbNG-W7WZwF0SKd8woo87Cdb3nzyUOrpn6fu1Jc/edit?usp=sharing
 
 ## Pert Diagram
-https://drive.google.com/file/d/1gdvin3XR4Av0XUTRXsUT9CiDLOROHJhe/view?usp=sharing
+https://drive.google.com/file/d/1I05ZWPfb9s1WtF5VDhBbgowL40TMEr9W/view?usp=sharing
