@@ -68,3 +68,6 @@ https://docs.google.com/spreadsheets/d/1HaoGhbNG-W7WZwF0SKd8woo87Cdb3nzyUOrpn6fu
 
 ## Pert Diagram
 https://drive.google.com/file/d/1I05ZWPfb9s1WtF5VDhBbgowL40TMEr9W/view?usp=sharing
+
+## Architecture and Design
+https://docs.google.com/document/d/1h3JSn7GFiIbquAjvniCYzsZJrik3KjEZU62RdXweWCE/edit?usp=sharing
