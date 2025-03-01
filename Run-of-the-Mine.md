@@ -51,6 +51,11 @@
 
 [Gantt Chart](https://github.com/users/wifijoe/projects/1)
 
+[Architecture doc](https://docs.google.com/document/d/1Y57UmFGBUvhZ5IclKa9GS5Iyx4TfV3m2IrYg3wPtA9I/edit?tab=t.0)
+
+<img width="757" alt="Screenshot 2025-03-01 at 2 19 52 PM" src="https://github.com/user-attachments/assets/906f01d3-1612-4e45-95ec-329185569380" />
+
+
 ## Notes and Design Documents 
 [Design Discussion Document](https://docs.google.com/document/d/1d8nhvarL7gpYoYkGzuNW_aV7DIV6VeCSR_LUY7dT_Nk/edit?usp=sharing)
 
