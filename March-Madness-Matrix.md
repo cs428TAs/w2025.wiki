@@ -56,6 +56,9 @@ In previous courses, I have built and trained lightweight neural networks for va
 PERT Chart
 ![Updated PERT](https://github.com/user-attachments/assets/dd173da6-8031-4420-8c58-e9356ee0b42c)
 
+## Architecture Document
+[Architecture and Design Document](https://docs.google.com/document/d/1mrf1qNCXmJygkc64y2goPOAqILC1EFvISWyElaT2FfY/edit?usp=sharing)
+
 
 ## Status Reports
 [Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing), 
