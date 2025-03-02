@@ -53,7 +53,7 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 
 ## Architecture/Design
 
-[Click here to see the document.](https://docs.google.com/document/d/1MZbZyEjqCA60cwSErGvjTaRUt2bWLfMB0770dKesQMA/edit?usp=sharing)[Wee
+[Click here to see the document.](https://docs.google.com/document/d/1MZbZyEjqCA60cwSErGvjTaRUt2bWLfMB0770dKesQMA/edit?usp=sharing)
 
 # Status Reports
 
