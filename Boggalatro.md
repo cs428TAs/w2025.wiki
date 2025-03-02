@@ -54,3 +54,5 @@ Software Engineer | Implements system designs and gameplay elements for their re
 
 ## [PERT Chart](https://drive.google.com/file/d/1ZSEZKGbjS2wtVYiriw3zbq5qh2HtaW0i/view?usp=sharing)
 
+## [Architecture and Design Document](https://docs.google.com/document/d/1SH-W3GJXMjqPAfXUbA0zdYC7lrHj7kPNg7l9wZtWLew/edit?usp=sharing)
+
