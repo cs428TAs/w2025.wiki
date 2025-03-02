@@ -7,6 +7,7 @@
     - [Roles](#Role-Responsibilities)
 - [Requirements](#Requirements)
 - [Charts](#Charts)
+- [Architecture](#Architecture)
 - [Status Reports](#Status-Reports)
 
 # Pitch
@@ -104,7 +105,26 @@ For Quikvote, we have identified several features that are more quality of life 
 ## GANT Chart
 ![Quikvote Gantt chart (1)](https://github.com/user-attachments/assets/9e3ba136-20ca-49e4-b3ce-18c630f64a35)
 
+# Architecture
 
+![Quikvote Architecture](https://github.com/user-attachments/assets/ed7212ef-a311-495a-b0a9-4adffb4f3865)
+
+
+## Write Up
+
+### Purpose
+
+Quikvote is a quick and easy way to get you and your group to vote together on whatever suits your fancy. It is a web hosted app where you can create a room, get a shareable code, QR code, or URL to give to your friends and family, and the all join together in a room to vote with a variety of options. You don't need an account if you don't care about keeping your result history, so you can instantly join the vote hassle free. Some of the options include the number of votes you get, approval voting, rank voting, or an options pre-round where you submit options before the vote begins. You can also change how the results are displayed as well, being as specific as to show who voted for what options, and as limited as only showing the winning result.
+
+### Design
+
+This app is split into a frontend and backend architecture. The frontend is developed in React and JavaScript, calling several APIs to login, create a room, and publish and retrieve results. The frontend also uses WebSocket technology to communicate with other clients in the same room to share new voting options in real time.
+
+The backend is hosted on a AWS EC2 instance in TypeScript, which handles all of the API endpoints that the frontend calls. it also reads and writes to a mongoDB database, which stores user info, voting session results, and room ids and their respective URLs. The models for the voting options are also stored on the backend, but the front end will handle the functionality given the model.
+
+### Workflow
+
+A user can start by registering/logging in to quikvote, and from their create a room. The room generates a four digit code which has an associated QR code and URL that can be shared to other users allowing them to join the same room. The host can set some moderator options for the vote, and then begin. Other users options will be added to the vote as they are created, and users can distribute their votes. Once you are down voting, you can lock in your vote, and once all users are locked in, or the host ends the voting round, the results are tabulated and displayed to the user on the results screen. All results are also stored in each user's history which can be found on the main menu.
 
 # Status Reports
 
