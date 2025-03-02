@@ -51,6 +51,10 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 
 [Click here to see the Gantt chart.](https://docs.google.com/spreadsheets/d/1uZTi9HWztqxw1LXhfpM3CeHmBPaLMRmB41HXlbkAQos/edit?usp=sharing)
 
+## Architecture/Design
+
+[Click here to see the document.](https://docs.google.com/document/d/1MZbZyEjqCA60cwSErGvjTaRUt2bWLfMB0770dKesQMA/edit?usp=sharing)[Wee
+
 # Status Reports
 
 [Week 1 | February 8th](https://docs.google.com/spreadsheets/d/1hoarlh1cgjRZDZLbuHR_XEek8_5UTy3a/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
@@ -58,3 +62,5 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 [Week 2 | February 15th](https://docs.google.com/spreadsheets/d/1b8Nhn0IcAV6UgxZqAdlmo-1Mk1_D4hLu/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
 
 [Week 3 | February 22nd](https://docs.google.com/spreadsheets/d/1T-TQvIdwEfjIr2-tjSjFSGaqgoqI6p6W/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+
+[Week 4 | March 1st](https://docs.google.com/spreadsheets/d/12ebDrPv1-fBtO7ZDk3nZL59Ul8caqYuz/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
