@@ -45,3 +45,5 @@ This project is part of *Sandbox*—a two-semester program where students work t
 [Deliverable 4: PERT & Gantt Charts](https://docs.google.com/document/d/1CN1FQmwor9x2jUEGqycjH-0xDt8DzGGLMThRfTwUsl0/edit?usp=sharing)
 
 [Deliverable 5: Architecture & Design](https://docs.google.com/document/d/1fhPndJtkK3jYeSYJ3O8KTRGIRnjFvoAS7qiscBFaQfc/edit?usp=sharing)
+
+[Deliverable 6: SQA Plan](https://docs.google.com/document/d/1Z2FFlUCqoyIZinhWpgH-3mo-FJOlz_B22EpWqyolx-E/edit?usp=sharing)
