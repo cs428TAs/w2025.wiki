@@ -11,6 +11,7 @@
 - <details> <summary> PERT chart </summary> <img src="https://github.com/user-attachments/assets/3a5823b5-f37d-415d-86d1-2d0cde6699f0"/> </details>
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1GSdwsAt8fEPywOsIkiYSRoRjD5f47kjcozV4jH7WSI8/edit?usp=sharing)
 - [Architecture and Design](https://docs.google.com/document/d/1o4Eq_4rDsGsYlBvfRQjaDIxXlZjux9fFHRazkcrnVD4/edit?usp=sharing)
+- [SQA/Test Plan](https://docs.google.com/document/d/1lqVRCklg7T_LwthADoA5tukaS7ALE89SQflli_xOSWA/edit?tab=t.0)
 
 ## Organization and Role Requirements
 | Name                 | Role                           | Team(s)              |
