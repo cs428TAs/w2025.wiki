@@ -9,6 +9,7 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 3. [[PriceMD Requirements]]
 4. [[PERT + Gantt Charts]]
 5. [[Architecture and Design]]
+6. [Test/SQA Document](https://docs.google.com/document/d/1yU59MqcPCYeK9CRbeSb22feGKr5K8oqQv3zScYoUFOk/)
 
 # Status Reports
 
