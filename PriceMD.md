@@ -18,7 +18,7 @@ PriceMD, the official name for the [[GoodRX for Hospital Costs]] project idea, i
 3. [Status Report 03](https://docs.google.com/spreadsheets/d/11e0DO_ek4BAg6WOv_BCQ6Rd6VrWmS4TEayhITXn1M-s/edit?gid=1579776387#gid=1579776387)
 4. [Status Report 04](https://docs.google.com/spreadsheets/d/1UflYvIMeZqMdaAjGvvuhWNgZaTIvaHKUTZkKG4b9Erw/edit)
 
-[Google Drive Folder With All Status Reports](https://drive.google.com/drive/folders/1ZXdt80tWUoVnMOcMe71cLAyp63pQ7JWE?usp=drive_link){:target="_blank"}
+[Google Drive Folder With All Status Reports](https://drive.google.com/drive/folders/1ZXdt80tWUoVnMOcMe71cLAyp63pQ7JWE?usp=drive_link)
 
 # Team Meeting Notes
 
