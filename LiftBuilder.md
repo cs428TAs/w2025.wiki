@@ -29,7 +29,7 @@ Enter **LiftBuilder**, an application that powers decision-making at the gym. Us
 * [Status Report 4](https://docs.google.com/spreadsheets/d/1W_ouOPDlouXn3jUwsxB7bQoxZC2kwoGOd-Cbxu5WRn0/edit?usp=sharing)
 * [Status Report 5](https://docs.google.com/spreadsheets/d/1lHLn3xVrtpnVQ2oQ2cqF9-5-fNzqEhc-uKlpgsgEgwI/edit?usp=sharing)
 * [Status Report 6](https://docs.google.com/spreadsheets/d/1xAD-D-kePjDf70TD7Z58vTos_FVEtvYLdE19nD9-m_s/edit?usp=sharing)
- [](https://docs.google.com/spreadsheets/d/1YEQjMa1gAj9tytKZRWdTKTpkO693ZFmmnMwUgprixRk/edit?usp=sharing)
+* [Status Report 7](https://docs.google.com/spreadsheets/d/1YEQjMa1gAj9tytKZRWdTKTpkO693ZFmmnMwUgprixRk/edit?usp=sharing)
  [](https://docs.google.com/spreadsheets/d/1Np5UwdqkleM108Egic_AXBNxKOB9bBdnn3hobEeaepI/edit?usp=sharing)
  [](https://docs.google.com/spreadsheets/d/1qZTgWr8gF20W91LmLPL0DHDGzalFKkAUFtvLchBsEwE/edit?usp=sharing)
  [](https://docs.google.com/spreadsheets/d/1yVqcscrtPLxZFuBso4CYTvzO2o4UEtVrj4MCDtkk5M0/edit?usp=sharing)
