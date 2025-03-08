@@ -57,6 +57,7 @@
 
 <img width="757" alt="Screenshot 2025-03-01 at 2 19 52 PM" src="https://github.com/user-attachments/assets/906f01d3-1612-4e45-95ec-329185569380" />
 
+[Test Plan doc](https://docs.google.com/document/d/1nEQdH9v2rk94SPX6DTdSSJ_s_c8BZe6lKb8BdtVUjD8/edit?usp=sharing)
 
 ## Notes and Design Documents 
 [Design Discussion Document](https://docs.google.com/document/d/1d8nhvarL7gpYoYkGzuNW_aV7DIV6VeCSR_LUY7dT_Nk/edit?usp=sharing)
