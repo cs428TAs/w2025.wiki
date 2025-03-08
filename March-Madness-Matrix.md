@@ -59,6 +59,9 @@ PERT Chart
 ## Architecture Document
 [Architecture and Design Document](https://docs.google.com/document/d/1mrf1qNCXmJygkc64y2goPOAqILC1EFvISWyElaT2FfY/edit?usp=sharing)
 
+## Testing/SQA Document
+[Document](https://docs.google.com/document/d/1CzYFQ9U1t1zWMS1QHDexpVC45Jz_5jeHsFebLN74qEE/edit?usp=sharing)
+
 
 ## Status Reports
 [Feb. 8](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?usp=sharing), 
