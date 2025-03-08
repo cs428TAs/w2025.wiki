@@ -40,6 +40,8 @@ TBD
  
 [Architecture Diagram](https://drive.google.com/file/d/1tdnrlRiJ-__kDmKOAeRwcvWbrC2JTWXQ/view?usp=sharing)
 
+[SQA Document](https://docs.google.com/document/d/1MxjlE4Sl02J5WRNq8XiQ0wCL4pQzxPCc8VnPWGIIKvQ/edit?usp=sharing)
+
 ## Status Reports
 [2/2/2025-2/8/2025](https://docs.google.com/spreadsheets/d/1FZsrUYQ2G_EWddlwRojRgtIKLI7MWYnB/edit?gid=146753629#gid=146753629)
 
