@@ -58,4 +58,4 @@ Software Engineer | Implements system designs and gameplay elements for their re
 
 ## [Architecture and Design Document](https://docs.google.com/document/d/1SH-W3GJXMjqPAfXUbA0zdYC7lrHj7kPNg7l9wZtWLew/edit?usp=sharing)
 
-## [Testing Document[(https://docs.google.com/document/d/1QdZVbZBe9bpQw06uwHdZDni3BTT8_sz1yGar4K4amYw/edit?usp=sharing)
+## [Testing Document](https://docs.google.com/document/d/1QdZVbZBe9bpQw06uwHdZDni3BTT8_sz1yGar4K4amYw/edit?usp=sharing)
