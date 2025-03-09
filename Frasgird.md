@@ -55,6 +55,10 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 
 [Click here to see the document.](https://docs.google.com/document/d/1MZbZyEjqCA60cwSErGvjTaRUt2bWLfMB0770dKesQMA/edit?usp=sharing)
 
+## Test/SQA
+
+[Click here to see the document.](https://docs.google.com/document/d/1SHuIlpp60XWhozNPiMbpHNLbqkFekG5fXXxPlR2h6h8/edit?usp=sharing)
+
 # Status Reports
 
 [Week 1 | February 8th](https://docs.google.com/spreadsheets/d/1hoarlh1cgjRZDZLbuHR_XEek8_5UTy3a/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
@@ -64,3 +68,5 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 [Week 3 | February 22nd](https://docs.google.com/spreadsheets/d/1T-TQvIdwEfjIr2-tjSjFSGaqgoqI6p6W/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
 
 [Week 4 | March 1st](https://docs.google.com/spreadsheets/d/12ebDrPv1-fBtO7ZDk3nZL59Ul8caqYuz/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+
+[Week 5 | March 8th](https://docs.google.com/spreadsheets/d/1wfQqD_U1sokhQpIyX8rYHMTbM0O2Mf7G/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
