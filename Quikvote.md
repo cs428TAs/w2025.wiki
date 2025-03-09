@@ -8,6 +8,7 @@
 - [Requirements](#Requirements)
 - [Charts](#Charts)
 - [Architecture](#Architecture)
+- [Testing Plan](#Testing-Plan)
 - [Status Reports](#Status-Reports)
 
 # Pitch
