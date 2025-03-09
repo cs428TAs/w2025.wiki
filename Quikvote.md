@@ -126,6 +126,10 @@ The backend is hosted on a AWS EC2 instance in TypeScript, which handles all of 
 
 A user can start by registering/logging in to quikvote, and from their create a room. The room generates a four digit code which has an associated QR code and URL that can be shared to other users allowing them to join the same room. The host can set some moderator options for the vote, and then begin. Other users options will be added to the vote as they are created, and users can distribute their votes. Once you are down voting, you can lock in your vote, and once all users are locked in, or the host ends the voting round, the results are tabulated and displayed to the user on the results screen. All results are also stored in each user's history which can be found on the main menu.
 
+# Testing Plan
+
+[Testing and QA Plan](https://docs.google.com/document/d/1of5kPqPKMez2TgLiLqq_6UUjvO_yCgOEZffWn6e697Q/edit?usp=sharing)
+
 # Status Reports
 
 |Week #| File |
