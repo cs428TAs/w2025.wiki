@@ -1,7 +1,8 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bd32aa4c-d722-4632-8881-73a6697be277" alt="Alt text" width="400" />
 </p>
-
+## Play Now
+You could read about run of the mine, but why not play instead? [Try it now!](https://run-of-the-mines.missinginfo.me/)
 ***Run of the Mine*** asks the question: What if Minesweeper… was awesome?!? The result? A rogue-like spelunking adventure! Players must rapidly mine through grid-based caves, collect treasures, and avoid an instant explosive death—all while racing the clock. This game was designed with supervision from a veteran game designer from Epic Games.
 
 - Mine tiles for treasure and use minesweeper logic to avoid an early demise.
