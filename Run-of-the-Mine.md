@@ -5,11 +5,11 @@
 ## Play Now
 You could read about Run of the Mine, but why not play instead? [Try it now!](https://run-of-the-mines.missinginfo.me)
 
-***Run of the Mine*** asks the question: What if Minesweeper… was awesome?!? The result? A rogue-like spelunking adventure! Players must rapidly mine through grid-based caves, collect treasures, and avoid an instant explosive death—all while racing the clock. This game was designed with supervision from a veteran game designer from Epic Games.
+***Run of the Mine*** asks the question: What if Minesweeper… was awesome?!? The result? A rogue-like spelunking adventure! Players must rapidly mine through grid-based caves, collect treasures, and avoid deadly hazards all while racing the clock.
 
 - Mine tiles for treasure and use minesweeper logic to avoid an early demise.
 - Each floor has a strict timer that triggers a collapse. Find the exit before it’s too late—or risk it all for more loot.
-- Boons & Upgrades: Find shops to sell treasures and purchase boons—enhance your mining radius, gain extra lives, or drop bombs to carve new paths.
+- Boons & Upgrades: Find shops to sell treasures and purchase boons
 
 
 ## Summary of Features
