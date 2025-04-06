@@ -76,3 +76,5 @@ Graphic Designer | Produces art assets according to the creative direction laid 
 [Week 7 | March 22nd](https://docs.google.com/spreadsheets/d/16PO1DJUzMZWDvVlyG8i2oJPLlturYQJF/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
 
 [Week 8 | March 29th](https://docs.google.com/spreadsheets/d/1tPmeZA36h-h_K00QWEe7kA_dj5pvG_UD/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
+
+[Week 9 | April 5th](https://docs.google.com/spreadsheets/d/1xM__u-274bCW8M6befEhOsiECeP9AN_x/edit?usp=sharing&ouid=110102645655630759540&rtpof=true&sd=true)
