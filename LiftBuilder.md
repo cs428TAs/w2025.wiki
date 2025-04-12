@@ -32,7 +32,7 @@ Enter **LiftBuilder**, an application that powers decision-making at the gym. Us
 * [Status Report 7](https://docs.google.com/spreadsheets/d/1YEQjMa1gAj9tytKZRWdTKTpkO693ZFmmnMwUgprixRk/edit?usp=sharing)
 * [Status Report 8](https://docs.google.com/spreadsheets/d/1Np5UwdqkleM108Egic_AXBNxKOB9bBdnn3hobEeaepI/edit?usp=sharing)
 * [Status Report 9](https://docs.google.com/spreadsheets/d/1qZTgWr8gF20W91LmLPL0DHDGzalFKkAUFtvLchBsEwE/edit?usp=sharing)
- [](https://docs.google.com/spreadsheets/d/1yVqcscrtPLxZFuBso4CYTvzO2o4UEtVrj4MCDtkk5M0/edit?usp=sharing)
+* [Status Report 10](https://docs.google.com/spreadsheets/d/1yVqcscrtPLxZFuBso4CYTvzO2o4UEtVrj4MCDtkk5M0/edit?usp=sharing)
  [](https://docs.google.com/spreadsheets/d/1a5Wd5tY-8ZFKadEEDGwNnaHHVBaTnz4-v7FUMu77LAg/edit?usp=sharing)
 
 
