@@ -144,4 +144,4 @@ A user can start by registering/logging in to quikvote, and from their create a 
 |7| [Mar 16 - Mar 22](https://docs.google.com/spreadsheets/d/10dEzy7a4-5GxkC5-crW3keisNftGz3kK/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
 |8| [Mar 23 - Mar 29](https://docs.google.com/spreadsheets/d/1OkF3KbSRHrMlr99OuyZxC0rit6yqkpIv/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
 |9| [Mar 30 - Apr 5](https://docs.google.com/spreadsheets/d/1-58nEKPtX3imAs0WWUWlXbIC8inCsLpC/edit?usp=sharing&ouid=114517962585612245154&rtpof=true&sd=true) |
-|10| [Apr 6 - Apr 12]()
+|10| [Apr 6 - Apr 12](https://docs.google.com/spreadsheets/d/18h10gxi8ecTCSTmSpGnZkieMXHZsCH_5/edit?usp=sharing&ouid=106468218775482322248&rtpof=true&sd=true)
