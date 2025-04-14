@@ -72,5 +72,5 @@ PERT Chart
 [Mar. 15](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=1856357474#gid=1856357474),
 [Mar. 22](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=1062841764#gid=1062841764),
 [Mar. 29](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=237702127#gid=237702127),
-[Apr. 4](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=97170858#gid=97170858)
+[Apr. 4](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=97170858#gid=97170858),
 [Apr. 12](https://docs.google.com/spreadsheets/d/1bDY6uUvwcVS9QqgrfK9HGY7qX1BUbRVmZ2-21pWIwFE/edit?gid=182925944#gid=182925944)
